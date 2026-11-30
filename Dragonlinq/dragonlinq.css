@@ -61,7 +61,7 @@ body::before {
   margin-right: 8px !important;
 }
 
-/* Moving white border, only on the "Top 10" slider (marked by top10-border.js) */
+/* Moving white border, only on the first game slider on the page ("Top 10") */
 @property --dl-angle {
   syntax: "<angle>";
   initial-value: 0deg;
@@ -72,11 +72,11 @@ body::before {
   to { --dl-angle: 360deg; }
 }
 
-[data-mj="widget-game-slider-container"][data-dl-top10] {
+[data-mj="page-content"] > [data-mj="widget-game-slider"]:not([data-mj="widget-game-slider"] ~ [data-mj="widget-game-slider"]) > [data-mj="widget-game-slider-container"] {
   position: relative !important;
 }
 
-[data-mj="widget-game-slider-container"][data-dl-top10]::after {
+[data-mj="page-content"] > [data-mj="widget-game-slider"]:not([data-mj="widget-game-slider"] ~ [data-mj="widget-game-slider"]) > [data-mj="widget-game-slider-container"]::after {
   content: "" !important;
   position: absolute !important;
   inset: 0 !important;
