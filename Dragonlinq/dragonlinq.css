@@ -49,4 +49,10 @@ body::before {
   backdrop-filter: blur(10px) !important;
   -webkit-backdrop-filter: blur(10px) !important;
   padding: 12px !important;
+  border-radius: 12px !important;
+}
+
+[data-mj="widget-game-slider"] {
+  margin-left: 8px !important;
+  margin-right: 8px !important;
 }
