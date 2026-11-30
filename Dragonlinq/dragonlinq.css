@@ -8,6 +8,7 @@
 }
 
 [data-mj="header"] {
+  border-radius: 0px 0px 20px 20px !important;
   border-bottom: solid 1px #ffffff17 !important;
   box-shadow: none !important;
   background-color: rgb(55 26 30 / 70%) !important;
@@ -32,6 +33,7 @@ body::before {
 }
 
 [data-mj="footer"] {
+  border-radius: 20px 20px 0px 0px !important;
   border-top: solid 1px #ffffff17 !important;
   border-bottom: solid 1px #ffffff17 !important;
   background-color: rgb(55 26 30 / 70%) !important;
