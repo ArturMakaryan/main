@@ -24,6 +24,6 @@ body::before {
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
-  z-index: -1 !important;
+  z-index: 0 !important;
   pointer-events: none !important;
 }
