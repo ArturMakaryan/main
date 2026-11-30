@@ -53,6 +53,7 @@ body::before {
   -webkit-backdrop-filter: blur(10px) !important;
   padding: 12px !important;
   border-radius: 12px !important;
+  max-width: 1400px !important;
 }
 
 [data-mj="widget-game-slider"] {
