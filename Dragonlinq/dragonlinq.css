@@ -6,3 +6,8 @@
   margin-right: auto !important;
   width: 100% !important;
 }
+
+[data-mj="header"] {
+  border-bottom: solid 1px #ffffff17 !important;
+  box-shadow: none !important;
+}
