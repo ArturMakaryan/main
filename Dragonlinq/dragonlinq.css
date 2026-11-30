@@ -48,7 +48,7 @@ body::before {
 [data-mj="widget-game-slider-container"] {
   border: solid 1px #ffffff17 !important;
   box-shadow: none !important;
-  background-color: rgb(55 26 30 / 70%) !important;
+  background-color: rgb(55 26 30 / 25%) !important;
   backdrop-filter: blur(10px) !important;
   -webkit-backdrop-filter: blur(10px) !important;
   padding: 12px !important;
