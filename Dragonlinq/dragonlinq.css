@@ -1,1 +1,8 @@
 /* Dragonlinq custom styles */
+
+[data-mj="footer"] > div {
+  max-width: 1432px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  width: 100% !important;
+}
