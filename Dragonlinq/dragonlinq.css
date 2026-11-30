@@ -32,6 +32,7 @@ body::before {
 }
 
 [data-mj="footer"] {
+  border-top: solid 1px #ffffff17 !important;
   border-bottom: solid 1px #ffffff17 !important;
   background-color: rgb(55 26 30 / 70%) !important;
   backdrop-filter: blur(10px) !important;
