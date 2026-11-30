@@ -10,6 +10,9 @@
 [data-mj="header"] {
   border-bottom: solid 1px #ffffff17 !important;
   box-shadow: none !important;
+  background-color: rgb(55 26 30 / 70%) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
 }
 
 body::before {
@@ -30,4 +33,8 @@ body::before {
 
 [data-mj="footer"] {
   border-bottom: solid 1px #ffffff17 !important;
+}
+
+[data-mj="custom-header"] {
+  background: transparent !important;
 }
