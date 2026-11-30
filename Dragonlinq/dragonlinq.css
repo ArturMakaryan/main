@@ -27,3 +27,7 @@ body::before {
   z-index: 0 !important;
   pointer-events: none !important;
 }
+
+[data-mj="footer"] {
+  border-bottom: solid 1px #ffffff17 !important;
+}
