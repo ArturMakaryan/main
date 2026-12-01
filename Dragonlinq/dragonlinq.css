@@ -262,3 +262,30 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
     pointer-events: none !important;
   }
 }
+
+/* Same glowing line under the custom-header on mobile/tablet (992px and below) */
+@media (max-width: 992px) {
+  [data-mj="custom-header"]::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: -1px !important;
+    height: 1px !important;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      #ff7a1a 12%,
+      #ffc752 30%,
+      #fff5cc 50%,
+      #ffc752 70%,
+      #ff7a1a 88%,
+      transparent 100%
+    ) !important;
+    box-shadow:
+      0 0 4px 1px rgba(255, 199, 82, 0.2),
+      0 0 12px 3px rgba(255, 122, 26, 0.4),
+      0 0 24px 6px rgba(255, 122, 26, 0.2) !important;
+    pointer-events: none !important;
+  }
+}
