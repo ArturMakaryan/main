@@ -44,3 +44,10 @@ body::before {
 [data-mj="custom-header"] {
   background: transparent !important;
 }
+
+[data-mj="widget-banner-slider"] {
+  position: relative !important;
+  border: solid 1px transparent !important;
+  border-image-source: linear-gradient(180deg, rgba(255, 245, 204, 1) 0%, rgba(255, 199, 82, 1) 45%, rgba(255, 122, 26, 1) 100%) !important;
+  border-image-slice: 1 !important;
+}
