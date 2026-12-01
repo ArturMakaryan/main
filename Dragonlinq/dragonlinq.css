@@ -288,3 +288,7 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
     pointer-events: none !important;
   }
 }
+
+.app-ltr-qd2xpc {
+  border-radius: 6px !important;
+}
