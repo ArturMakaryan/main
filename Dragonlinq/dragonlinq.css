@@ -138,3 +138,36 @@ button.app-ltr-1eq8t0t > *,
 button.app-rtl-1eq8t0t > * {
   display: none !important;
 }
+
+/* Balance labels: show USD instead of MAD (LTR + RTL).
+   "MAD" is pushed out of the <p> and clipped; "USD" sits in the freed space.
+   No background cover needed, so it works on the transparent/blurred header. */
+span.app-ltr-0:has(> p.app-ltr-1959n0c),
+span.app-ltr-0:has(> p.app-ltr-10hdcht),
+span.app-rtl-0:has(> p.app-rtl-1959n0c),
+span.app-rtl-0:has(> p.app-rtl-10hdcht) {
+  position: relative !important;
+  display: inline-block !important;
+  padding-left: 2.1em !important;
+}
+
+span.app-ltr-0 > p.app-ltr-1959n0c,
+span.app-ltr-0 > p.app-ltr-10hdcht,
+span.app-rtl-0 > p.app-rtl-1959n0c,
+span.app-rtl-0 > p.app-rtl-10hdcht {
+  position: static !important;
+  overflow: hidden !important;
+  text-indent: -2.2em !important;
+  white-space: nowrap !important;
+}
+
+span.app-ltr-0 > p.app-ltr-1959n0c::before,
+span.app-ltr-0 > p.app-ltr-10hdcht::before,
+span.app-rtl-0 > p.app-rtl-1959n0c::before,
+span.app-rtl-0 > p.app-rtl-10hdcht::before {
+  content: "USD" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  text-indent: 0 !important;
+}
