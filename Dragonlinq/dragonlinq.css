@@ -83,7 +83,6 @@ body::before {
   justify-content: center !important;
   padding: 0 20px !important;
   border-radius: 999px !important;
-  border: 2px solid transparent !important;
   background:
     linear-gradient(105deg, #fff6c4 0%, #efd690 14%, #ddb862 34%, #c4912f 52%, #cfa149 62%, #dcb661 80%, #ecd08a 100%) padding-box,
     linear-gradient(180deg, #f6e3a1 0%, #d7a640 30%, #b9852a 55%, #e2b348 80%, #f6d56f 100%) border-box !important;
