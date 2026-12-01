@@ -243,7 +243,7 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
     left: 0 !important;
     right: 0 !important;
     bottom: -1px !important;
-    height: 2px !important;
+    height: 1px !important;
     background: linear-gradient(
       90deg,
       transparent 0%,
