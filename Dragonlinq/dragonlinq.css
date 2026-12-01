@@ -255,7 +255,7 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
       transparent 100%
     ) !important;
     box-shadow:
-      0 0 4px 1px rgba(255, 199, 82, 0.8),
+      0 0 4px 1px rgb(182 147 74 / 80%),
       0 0 12px 3px rgba(255, 122, 26, 0.4),
       0 0 24px 6px rgba(255, 122, 26, 0.2) !important;
     pointer-events: none !important;
