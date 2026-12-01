@@ -236,7 +236,7 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   background-repeat: no-repeat !important;
 }
 
-/* Glowing light-red line under the header (desktop only, 993px and up) */
+/* Glowing cream-gold-orange line under the header, same palette as banner border (desktop only, 993px and up) */
 @media (min-width: 993px) {
   [data-mj="header"]::after {
     content: "" !important;
@@ -248,17 +248,17 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
     background: linear-gradient(
       90deg,
       transparent 0%,
-      #d43a2a 12%,
-      #ff6a4d 30%,
-      #ffe4cc 50%,
-      #ff6a4d 70%,
-      #d43a2a 88%,
+      #ff7a1a 12%,
+      #ffc752 30%,
+      #fff5cc 50%,
+      #ffc752 70%,
+      #ff7a1a 88%,
       transparent 100%
     ) !important;
     box-shadow:
-      0 0 4px 1px rgba(255, 130, 90, 0.8),
-      0 0 12px 3px rgba(255, 90, 60, 0.4),
-      0 0 24px 6px rgba(230, 60, 40, 0.2) !important;
+      0 0 4px 1px rgba(255, 199, 82, 0.8),
+      0 0 12px 3px rgba(255, 122, 26, 0.4),
+      0 0 24px 6px rgba(255, 122, 26, 0.2) !important;
     pointer-events: none !important;
   }
 }
