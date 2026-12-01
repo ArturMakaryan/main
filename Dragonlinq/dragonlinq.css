@@ -183,3 +183,23 @@ span.app-rtl-ilfj1r > img[src$="/mad.png"] {
   content: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@0f5798f/Dragonlinq/usd-currency.svg") !important;
   object-fit: contain !important;
 }
+
+/* Currency row (icon + "MAD" label): show USD icon and text (LTR + RTL) */
+div.app-ltr-1eqbxal > img[src$="/mad.png"],
+div.app-rtl-1eqbxal > img[src$="/mad.png"] {
+  content: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@0f5798f/Dragonlinq/usd-currency.svg") !important;
+  width: 20px !important;
+  height: 20px !important;
+  object-fit: contain !important;
+}
+
+div.app-ltr-1eqbxal > p.app-ltr-1xdhyk6,
+div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6 {
+  font-size: 0 !important;
+}
+
+div.app-ltr-1eqbxal > p.app-ltr-1xdhyk6::before,
+div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
+  content: "USD" !important;
+  font-size: 14px !important;
+}
