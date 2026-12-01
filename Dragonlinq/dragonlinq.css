@@ -80,7 +80,8 @@ body::before {
 [data-mj="login-button"],
 .app-ltr-1u6xpjj,
 .app-ltr-12mghsj,
-.app-ltr-e6k1p9 {
+.app-ltr-e6k1p9,
+.app-ltr-or92qj {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -101,7 +102,8 @@ body::before {
 [data-mj="login-button"] span,
 .app-ltr-1u6xpjj span,
 .app-ltr-12mghsj span,
-.app-ltr-e6k1p9 span {
+.app-ltr-e6k1p9 span,
+.app-ltr-or92qj span {
   color: #4a2805 !important;
   font-weight: 800 !important;
   text-transform: uppercase !important;
@@ -112,14 +114,16 @@ body::before {
 [data-mj="login-button"]:hover,
 .app-ltr-1u6xpjj:hover,
 .app-ltr-12mghsj:hover,
-.app-ltr-e6k1p9:hover {
+.app-ltr-e6k1p9:hover,
+.app-ltr-or92qj:hover {
   filter: brightness(1.08) !important;
 }
 
 [data-mj="login-button"]:active,
 .app-ltr-1u6xpjj:active,
 .app-ltr-12mghsj:active,
-.app-ltr-e6k1p9:active {
+.app-ltr-e6k1p9:active,
+.app-ltr-or92qj:active {
   transform: translateY(1px) !important;
   filter: brightness(0.95) !important;
 }
