@@ -37,6 +37,12 @@ body::before {
   pointer-events: none !important;
 }
 
+@media (max-width: 850px) {
+  body::before {
+    background-image: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@c230b61/Dragonlinq/body-bg-mobile.webp") !important;
+  }
+}
+
 [data-mj="footer"] {
   border-radius: 20px 20px 0px 0px !important;
   border-top: solid 1px #ffffff17 !important;
