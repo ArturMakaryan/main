@@ -7,17 +7,29 @@
   width: 100% !important;
 }
 
-[data-mj="header"] {
-  border-bottom: solid 1px #ffffff17 !important;
-  box-shadow: none !important;
-  background-color: rgb(55 26 30 / 70%) !important;
-  backdrop-filter: blur(10px) !important;
-  -webkit-backdrop-filter: blur(10px) !important;
-}
-
+/* Desktop (993px and up): style the header, custom-header transparent */
 @media (min-width: 993px) {
   [data-mj="header"] {
+    border-bottom: solid 1px #ffffff17 !important;
+    box-shadow: none !important;
+    background-color: rgb(55 26 30 / 70%) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
     border-radius: 0px 0px 20px 20px !important;
+  }
+
+  [data-mj="custom-header"] {
+    background: transparent !important;
+  }
+}
+
+/* Mobile/tablet (992px and below): only the custom-header is styled */
+@media (max-width: 992px) {
+  [data-mj="custom-header"] {
+    background: #380f169c !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border-bottom: solid 1px #ffffff17 !important;
   }
 }
 
@@ -50,10 +62,6 @@ body::before {
   background-color: rgb(55 26 30 / 70%) !important;
   backdrop-filter: blur(10px) !important;
   -webkit-backdrop-filter: blur(10px) !important;
-}
-
-[data-mj="custom-header"] {
-  background: transparent !important;
 }
 
 [data-mj="widget-banner-slider"] {
