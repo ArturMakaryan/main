@@ -171,3 +171,15 @@ span.app-rtl-0 > p.app-rtl-10hdcht::before {
   top: 0 !important;
   text-indent: 0 !important;
 }
+
+/* Balance currency icon: show USD svg instead of mad.png (LTR + RTL) */
+span.app-ltr-ilfj1r > object[data$="/mad.png"],
+span.app-rtl-ilfj1r > object[data$="/mad.png"] {
+  display: none !important;
+}
+
+span.app-ltr-ilfj1r > img[src$="/mad.png"],
+span.app-rtl-ilfj1r > img[src$="/mad.png"] {
+  content: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@0f5798f/Dragonlinq/usd-currency.svg") !important;
+  object-fit: contain !important;
+}
