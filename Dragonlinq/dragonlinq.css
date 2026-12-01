@@ -15,7 +15,6 @@
     background-color: rgb(55 26 30 / 70%) !important;
     backdrop-filter: blur(10px) !important;
     -webkit-backdrop-filter: blur(10px) !important;
-    border-radius: 0px 0px 20px 20px !important;
   }
 
   [data-mj="custom-header"] {
@@ -242,8 +241,8 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   [data-mj="header"]::after {
     content: "" !important;
     position: absolute !important;
-    left: 20px !important;  /* = header border-radius, so the line starts after the curve */
-    right: 20px !important;
+    left: 0 !important;
+    right: 0 !important;
     bottom: -1px !important;
     height: 2px !important;
     background: linear-gradient(
