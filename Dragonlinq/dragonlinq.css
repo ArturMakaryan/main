@@ -227,3 +227,12 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 .app-ltr-efniw9 {
   box-shadow: none !important;
 }
+
+.app-ltr-ay9269 {
+  border: 1px solid red !important;
+  border-radius: 10px !important;
+  background-image: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@e8dc348/Dragonlinq/sparks.png") !important;
+  background-position: bottom center !important;
+  background-size: 100% auto !important;
+  background-repeat: no-repeat !important;
+}
