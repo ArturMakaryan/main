@@ -93,8 +93,8 @@ body::before {
   filter: brightness(0.95) !important;
 }
 
-button.app-ltr-1eq8tOt,
-button.app-rtl-1eq8tOt {
+button.app-ltr-1eq8t0t,
+button.app-rtl-1eq8t0t {
   width: 54px !important;
   min-width: 54px !important;
   height: 54px !important;
@@ -114,14 +114,14 @@ button.app-rtl-1eq8tOt {
   transition: transform 180ms ease !important;
 }
 
-button.app-ltr-1eq8tOt:hover,
-button.app-ltr-1eq8tOt:focus-visible,
-button.app-rtl-1eq8tOt:hover,
-button.app-rtl-1eq8tOt:focus-visible {
+button.app-ltr-1eq8t0t:hover,
+button.app-ltr-1eq8t0t:focus-visible,
+button.app-rtl-1eq8t0t:hover,
+button.app-rtl-1eq8t0t:focus-visible {
   transform: scale(1.08) !important;
 }
 
-button.app-ltr-1eq8tOt > *,
-button.app-rtl-1eq8tOt > * {
+button.app-ltr-1eq8t0t > *,
+button.app-rtl-1eq8t0t > * {
   display: none !important;
 }
