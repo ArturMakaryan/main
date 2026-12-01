@@ -236,3 +236,38 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   background-size: 100% auto !important;
   background-repeat: no-repeat !important;
 }
+
+/* Moving light streak around the ay9269 gold border */
+@property --dl-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes dl-border-spin {
+  to { --dl-angle: 360deg; }
+}
+
+.app-ltr-ay9269 {
+  position: relative !important;
+}
+
+.app-ltr-ay9269::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: -1px !important;
+  padding: 1px !important;
+  border-radius: inherit !important;
+  background: conic-gradient(
+    from var(--dl-angle),
+    transparent 0deg,
+    transparent 270deg,
+    rgba(255, 242, 196, 1) 340deg,
+    transparent 360deg
+  ) !important;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
+  -webkit-mask-composite: xor !important;
+  mask-composite: exclude !important;
+  animation: dl-border-spin 4s linear infinite !important;
+  pointer-events: none !important;
+}
