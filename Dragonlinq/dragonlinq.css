@@ -346,3 +346,9 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 [data-mj="game-catalog-mobile-categories"]:not(:has(> [data-mj="game-catalog-mobile-category-chip"] ~ [data-mj="game-catalog-mobile-category-chip"])) {
   display: none !important;
 }
+
+[data-mj="sidebar"] {
+  background: #380f169c !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
