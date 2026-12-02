@@ -46,6 +46,7 @@ body::before {
   background-repeat: no-repeat !important;
   z-index: 0 !important;
   pointer-events: none !important;
+  opacity: 60% !important;
 }
 
 @media (max-width: 850px) {
