@@ -235,11 +235,6 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   font-weight: 300 !important;
 }
 
-.app-ltr-efniw9 {
-  box-shadow: none !important;
-  display: none !important;
-}
-
 .app-ltr-ay9269 {
   border: 1px solid #e0ba61 !important;
   border-radius: 10px !important;
@@ -305,10 +300,6 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 
 [data-mj="widget-game-card"] {
   border-radius: 6px !important;
-}
-
-.app-ltr-x4xc5i {
-  display: none !important;
 }
 
 .app-ltr-19dn2po {
