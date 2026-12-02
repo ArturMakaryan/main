@@ -57,6 +57,7 @@ body::before {
 
 [data-mj="footer"] {
   margin-top: 100px !important;
+  background-color: #070102 !important;
 }
 
 [data-mj="widget-banner-slider"] {
@@ -320,7 +321,7 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 
 /* Footer: animated sea (waves, sea dragon, koi) sitting on the footer's top edge.
    To switch back to the grass/embers version use:
-   url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@7a82e89/Dragonlinq/footer-waves.svg") center bottom / 100% 270px, height 270px */
+   url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@51b9253/Dragonlinq/footer-waves.svg") center bottom / 100% 270px, height 270px */
 [data-mj="footer"] {
   position: relative !important;
 }
@@ -333,7 +334,7 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   bottom: 100% !important;
   height: 260px !important;
   margin-bottom: -1px !important;
-  background: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@7a82e89/Dragonlinq/footer-sea.svg") center bottom / 100% 260px no-repeat !important;
+  background: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@51b9253/Dragonlinq/footer-sea.svg") center bottom / 100% 260px no-repeat !important;
   pointer-events: none !important;
   z-index: 0 !important;
 }
