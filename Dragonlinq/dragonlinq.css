@@ -334,7 +334,6 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   height: 260px !important;
   margin-bottom: -1px !important;
   background: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@7a82e89/Dragonlinq/footer-sea.svg") center bottom / 100% 260px no-repeat !important;
-  opacity: 0.7 !important;
   pointer-events: none !important;
   z-index: 0 !important;
 }
