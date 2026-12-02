@@ -341,3 +341,8 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   pointer-events: none !important;
   z-index: 0 !important;
 }
+
+/* Mobile game categories: hide the bar when it has only one chip (e.g. just "All"), show it with 2+ */
+[data-mj="game-catalog-mobile-categories"]:not(:has(> [data-mj="game-catalog-mobile-category-chip"] ~ [data-mj="game-catalog-mobile-category-chip"])) {
+  display: none !important;
+}
