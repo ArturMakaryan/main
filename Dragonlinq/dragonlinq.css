@@ -334,7 +334,12 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   bottom: 100% !important;
   height: 260px !important;
   margin-bottom: -1px !important;
-  background: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@51b9253/Dragonlinq/footer-sea.svg") center bottom / 100% 260px no-repeat !important;
+  /* layers, top to bottom: waves SVG, two red glows, base colour */
+  background:
+    url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@51b9253/Dragonlinq/footer-sea.svg") center bottom / 100% 260px no-repeat,
+    radial-gradient(60% 70% at 15% 100%, #84293c 0%, transparent 70%),
+    radial-gradient(50% 60% at 90% 100%, #6b2c37 0%, transparent 70%),
+    #160407 !important;
   pointer-events: none !important;
   z-index: 0 !important;
 }
