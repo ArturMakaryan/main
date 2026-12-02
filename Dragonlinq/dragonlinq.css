@@ -321,3 +321,22 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 .app-ltr-1v53339 {
   border-radius: 0 !important;
 }
+
+/* Footer: animated grass/embers silhouette sitting on the footer's top edge */
+[data-mj="footer"] {
+  position: relative !important;
+}
+
+[data-mj="footer"]::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 100% !important;
+  height: 270px !important;
+  margin-bottom: -1px !important;
+  background: url("https://cdn.jsdelivr.net/gh/ArturMakaryan/main@02f586c/Dragonlinq/footer-waves.svg") center bottom / 100% 270px no-repeat !important;
+  opacity: 0.7 !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
