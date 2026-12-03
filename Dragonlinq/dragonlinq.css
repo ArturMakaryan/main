@@ -433,7 +433,7 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   border: 1px solid #e1906430 !important;
 }
 
-/* Game slider list: small inner spacing (top, bottom, left) */
+/* Game slider list: small inner spacing on all sides */
 [data-mj="widget-game-slider-list"] {
-  padding: 4px 0 4px 4px !important;
+  padding: 4px !important;
 }
