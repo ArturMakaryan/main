@@ -439,3 +439,8 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   overflow-x: clip !important;
   overflow-y: visible !important;
 }
+
+/* Hide header navigation */
+[data-mj="header-nav"] {
+  display: none !important;
+}
