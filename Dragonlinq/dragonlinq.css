@@ -434,7 +434,8 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   border: 1px solid #e1906430 !important;
 }
 
-/* Game slider list: small inner spacing on all sides */
+/* Game slider list: clip only left/right overflow (top/bottom stay visible, e.g. for tilted cards) */
 [data-mj="widget-game-slider-list"] {
-  padding: 4px !important;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
 }
