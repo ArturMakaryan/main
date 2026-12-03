@@ -383,3 +383,43 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   -webkit-mask-image: radial-gradient(ellipse 55% 95% at 50% 100%, #000 0%, rgba(0, 0, 0, 0.6) 35%, rgba(0, 0, 0, 0.2) 65%, transparent 100%);
   mask-image: radial-gradient(ellipse 55% 95% at 50% 100%, #000 0%, rgba(0, 0, 0, 0.6) 35%, rgba(0, 0, 0, 0.2) 65%, transparent 100%);
 }
+
+/* 3D tilt hover on game cards (mouse/trackpad devices only).
+   Tilt angle and glare position come from game-card-tilt.js via --dl-rx/--dl-ry/--dl-gx/--dl-gy. */
+@media (hover: hover) and (pointer: fine) {
+  [data-mj="widget-game-card"] {
+    transform: perspective(700px) rotateX(var(--dl-rx, 0deg)) rotateY(var(--dl-ry, 0deg)) scale(var(--dl-s, 1)) !important;
+    transition: transform 0.45s cubic-bezier(0.18, 1.4, 0.53, 1), box-shadow 0.35s ease !important;
+    will-change: transform;
+  }
+
+  [data-mj="widget-game-card"].dl-tilting {
+    transition: transform 0.1s ease-out, box-shadow 0.35s ease !important;
+  }
+
+  [data-mj="widget-game-card"]:hover {
+    --dl-s: 1.02;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 199, 82, 0.45) !important;
+    z-index: 2;
+  }
+
+  [data-mj="widget-game-card"]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    background: radial-gradient(circle at var(--dl-gx, 50%) var(--dl-gy, 0%), rgba(255, 240, 200, 0.28), transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 3;
+  }
+
+  [data-mj="widget-game-card"]:hover::after {
+    opacity: 1;
+  }
+
+  .keen-slider__slide:has(> div > [data-mj="widget-game-card"]) {
+    overflow: visible !important;
+  }
+}
