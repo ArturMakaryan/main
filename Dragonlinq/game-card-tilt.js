@@ -1,11 +1,11 @@
 /* Dragonlinq: 3D tilt on game cards that follows the mouse.
-   Sets CSS variables on [data-mj="widget-game-card"]; the styling lives in dragonlinq.css.
+   Sets CSS variables on [data-mj="widget-game-card"] and [data-mj="game-catalog-card"]; the styling lives in dragonlinq.css.
    Runs only on devices with a mouse/trackpad. */
 (function () {
   if (!window.matchMedia || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
 
   var MAX = 10; // max tilt in degrees
-  var SEL = '[data-mj="widget-game-card"]';
+  var SEL = '[data-mj="widget-game-card"], [data-mj="game-catalog-card"]';
   var cur = null;
 
   function reset(card) {
