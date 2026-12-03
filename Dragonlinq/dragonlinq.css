@@ -444,3 +444,10 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 [data-mj="header-nav"] {
   display: none !important;
 }
+
+/* app-ltr-kg79gp: no background colour, blur what is behind it instead */
+.app-ltr-kg79gp {
+  background-color: transparent !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  backdrop-filter: blur(12px) !important;
+}
