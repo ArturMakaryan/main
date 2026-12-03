@@ -353,15 +353,21 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   -webkit-backdrop-filter: blur(10px) !important;
 }
 
-[data-mj="widget-game-slider-header"] p {
+[data-mj="widget-game-slider-header"] p,
+[data-mj="widget-collection-slider-container"] p {
   display: inline-block !important;
-  background: linear-gradient(180deg, #fff6c4 0%, #f6d56f 25%, #d7a640 50%, #b9852a 65%, #e2b348 85%, #f6e3a1 100%) !important;
+  background: linear-gradient(
+    180deg,
+    #fffbe0 0%,
+    #ffe96b 18%,
+    #ffd21f 40%,
+    #fff3a8 49%,
+    #f0a500 51%,
+    #e08a00 70%,
+    #b85c00 100%
+  ) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
   color: transparent !important;
-  filter:
-    drop-shadow(0 1px 0 rgba(74, 40, 5, 0.9))
-    drop-shadow(0 3px 4px rgba(0, 0, 0, 0.55))
-    drop-shadow(0 0 8px rgba(246, 213, 111, 0.35)) !important;
 }
