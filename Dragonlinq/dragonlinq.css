@@ -428,7 +428,8 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 .app-ltr-1ge6jk7:not(:disabled),
 .app-ltr-1tvkieo:not(:disabled),
 .app-ltr-1ns1ce2:not(:disabled),
-.app-ltr-1lfghbb:not(:disabled) {
+.app-ltr-1lfghbb:not(:disabled),
+.app-ltr-e8aqv:not(:disabled) {
   background: #a4675f3d;
   border: 1px solid #e1906430 !important;
 }
