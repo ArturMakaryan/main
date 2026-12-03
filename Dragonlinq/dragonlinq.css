@@ -427,7 +427,8 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
 /* Slider arrow buttons: tinted background and border only when the arrow is active (not disabled) */
 .app-ltr-1ge6jk7:not(:disabled),
 .app-ltr-1tvkieo:not(:disabled),
-.app-ltr-1ns1ce2:not(:disabled) {
+.app-ltr-1ns1ce2:not(:disabled),
+.app-ltr-1lfghbb:not(:disabled) {
   background: #a4675f3d;
   border: 1px solid #e1906430 !important;
 }
