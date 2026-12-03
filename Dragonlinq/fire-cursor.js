@@ -9,9 +9,9 @@
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var TEXT = 'input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="range"]),textarea,select,[contenteditable="true"],[contenteditable=""]';
-  var MAX = 160;           // max particles on screen
-  var IDLE_RATE = 0.6;     // particles per frame while the mouse is still
-  var MOVE_RATE = 0.12;    // extra particles per px moved
+  var MAX = 50;            // max particles on screen
+  var IDLE_RATE = 0.35;    // particles per frame while the mouse is still
+  var MOVE_RATE = 0.03;    // extra particles per px moved
 
   var cv = document.createElement('canvas');
   cv.id = 'dl-fire-trail';
@@ -37,13 +37,13 @@
 
   function spawn(x, y, boost) {
     if (parts.length >= MAX) return;
-    var life = 32 + Math.random() * 28 * (boost ? 1.3 : 1); // frames
+    var life = 18 + Math.random() * 14; // frames
     parts.push({
-      x: x + (Math.random() - 0.5) * 6,
+      x: x + (Math.random() - 0.5) * 4,
       y: y + 1,
       vx: (Math.random() - 0.5) * 0.5,
-      vy: -(0.7 + Math.random() * 1.1) * (boost ? 1.2 : 1),
-      r: 3.5 + Math.random() * 3.5,
+      vy: -(0.5 + Math.random() * 0.7),
+      r: 2.2 + Math.random() * 2,
       life: life,
       max: life,
       wob: Math.random() * 6.28
@@ -63,7 +63,7 @@
     ctx.clearRect(0, 0, W, H);
 
     if (active && mx >= 0) {
-      var moved = lx < 0 ? 0 : Math.min(Math.hypot(mx - lx, my - ly), 80);
+      var moved = lx < 0 ? 0 : Math.min(Math.hypot(mx - lx, my - ly), 40);
       carry += IDLE_RATE + moved * MOVE_RATE;
       while (carry >= 1) { spawn(mx, my, moved > 2); carry -= 1; }
       lx = mx; ly = my;
