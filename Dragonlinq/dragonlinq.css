@@ -347,6 +347,11 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   display: none !important;
 }
 
+/* Desktop category slider: same rule; items sit inside keen-slider <li> slides, so count the slides that hold an item */
+[data-mj="game-catalog-category-slider"]:not(:has([data-mj="game-catalog-category-slider-list"] > * ~ * [data-mj="game-catalog-category-slider-item"])) {
+  display: none !important;
+}
+
 [data-mj="sidebar"] {
   background: #380f16c2 !important;
   backdrop-filter: blur(10px) !important;
