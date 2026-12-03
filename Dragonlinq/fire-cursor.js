@@ -1,81 +1,117 @@
-/* Dragonlinq: animated fire mouse cursor.
-   Hides the normal cursor and draws a flickering flame that follows the mouse.
-   Text fields keep the normal text cursor (the flame hides there), and so do game iframes.
-   Runs only on devices with a mouse/trackpad. If this file doesn't load, the static fire cursor
-   from dragonlinq.css is used instead. */
+/* Dragonlinq: small flames rising from the top of the mouse cursor.
+   The cursor itself is the static fire cursor from dragonlinq.css; this only adds the rising flames,
+   drawn on a click-through canvas. Calm flicker when the mouse is still, more flames while it moves.
+   Off over text fields and game iframes, and on phones/tablets (mouse/trackpad devices only). */
 (function () {
   if (window.__dlFireCursor) return;
   window.__dlFireCursor = true;
   if (!window.matchMedia || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  var HX = 10, HY = 3; // hotspot: the flame's tip, in px from the top-left of the 32px icon
   var TEXT = 'input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="range"]),textarea,select,[contenteditable="true"],[contenteditable=""]';
-  var CLICK = 'a,button,[role="button"],label,summary';
+  var MAX = 160;           // max particles on screen
+  var IDLE_RATE = 0.6;     // particles per frame while the mouse is still
+  var MOVE_RATE = 0.12;    // extra particles per px moved
 
-  var css =
-    'html.dl-fire-on,html.dl-fire-on *{cursor:none!important}' +
-    'html.dl-fire-on ' + TEXT.split(',').join(',html.dl-fire-on ') + '{cursor:text!important}' +
-    'html.dl-fire-on iframe{cursor:auto!important}' +
-    '#dl-fire-cursor{position:fixed;left:0;top:0;width:32px;height:32px;pointer-events:none;z-index:2147483647;opacity:0;transition:opacity .15s;will-change:transform}' +
-    '#dl-fire-cursor.dl-show{opacity:1}' +
-    '#dl-fire-cursor.dl-hide{opacity:0}' +
-    '#dl-fire-cursor .dlf{display:block;width:32px;height:32px;overflow:visible;transform-origin:' + HX + 'px ' + HY + 'px;transition:transform .15s ease;filter:drop-shadow(0 0 3px rgba(255,110,0,.8)) drop-shadow(0 0 8px rgba(255,60,0,.35))}' +
-    '#dl-fire-cursor.dl-hot .dlf{transform:scale(1.18)}' +
-    '#dl-fire-cursor.dl-down .dlf{transform:scale(.85)}' +
-    '#dl-fire-cursor .dlf-o,#dl-fire-cursor .dlf-i{transform-box:fill-box;transform-origin:50% 100%}' +
-    '#dl-fire-cursor .dlf-o{animation:dlf-o .55s ease-in-out infinite}' +
-    '#dl-fire-cursor .dlf-i{animation:dlf-i .4s ease-in-out infinite}' +
-    '#dl-fire-cursor .dlf-s{transform-box:fill-box;transform-origin:50% 50%;animation:dlf-s .9s ease-out infinite}' +
-    '#dl-fire-cursor .dlf-s2{animation-delay:.45s}' +
-    '@keyframes dlf-o{0%,100%{transform:scale(1,1) skewX(0)}25%{transform:scale(.95,1.08) skewX(-4deg)}50%{transform:scale(1.03,.95) skewX(2deg)}75%{transform:scale(.97,1.05) skewX(-1deg)}}' +
-    '@keyframes dlf-i{0%,100%{transform:scale(1,1);opacity:1}30%{transform:scale(.9,1.14);opacity:.85}60%{transform:scale(1.06,.92);opacity:1}}' +
-    '@keyframes dlf-s{0%{transform:translate(0,0) scale(1);opacity:0}15%{opacity:1}100%{transform:translate(0,-7px) scale(.3);opacity:0}}';
+  var cv = document.createElement('canvas');
+  cv.id = 'dl-fire-trail';
+  cv.setAttribute('aria-hidden', 'true');
+  cv.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483647';
+  var ctx = cv.getContext('2d');
+  var dpr = 1, W = 0, H = 0;
 
-  var svg =
-    '<svg class="dlf" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">' +
-    '<defs>' +
-    '<linearGradient id="dlf-go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb000"/><stop offset=".55" stop-color="#ff5a00"/><stop offset="1" stop-color="#c81400"/></linearGradient>' +
-    '<linearGradient id="dlf-gi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#fffbe0"/></linearGradient>' +
-    '</defs>' +
-    '<g transform="rotate(-25 16 16)">' +
-    '<path class="dlf-s" d="M20 7c.8 1.4 1.4 2.2 1.1 3.2-.3 1-1.8 1-2.1 0-.3-1 .4-1.8 1-3.2z" fill="#ffb000"/>' +
-    '<path class="dlf-s dlf-s2" d="M12 9c.6 1.1 1.1 1.8.9 2.6-.2.8-1.5.8-1.7 0-.2-.8.3-1.5.8-2.6z" fill="#ffd060"/>' +
-    '<path class="dlf-o" d="M16 2C18 8 26 12 26 20C26 26 21.5 30 16 30C10.5 30 6 26 6 20C6 15 9 12 10 8C11 11 12 13 14 13C14 9 14 5 16 2Z" fill="url(#dlf-go)" stroke="#3a0600" stroke-width="1.2" stroke-linejoin="round"/>' +
-    '<path class="dlf-i" d="M16 14C17 17 21 19 21 23C21 26.5 18.8 28.5 16 28.5C13.2 28.5 11 26.5 11 23C11 20 13 19 13.5 17C14.5 18.5 15 18 16 14Z" fill="url(#dlf-gi)"/>' +
-    '</g></svg>';
-
-  var st = document.createElement('style');
-  st.id = 'dl-fire-cursor-style';
-  st.textContent = css;
-  document.head.appendChild(st);
-
-  var el = document.createElement('div');
-  el.id = 'dl-fire-cursor';
-  el.setAttribute('aria-hidden', 'true');
-  el.innerHTML = svg;
-
-  function mount() {
-    document.body.appendChild(el);
-    document.documentElement.classList.add('dl-fire-on');
+  function size() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
+
+  function mount() { document.body.appendChild(cv); size(); }
   if (document.body) mount(); else document.addEventListener('DOMContentLoaded', mount);
+  window.addEventListener('resize', size);
+
+  var parts = [];
+  var mx = -1, my = -1, lx = -1, ly = -1;
+  var active = false, running = false, carry = 0;
+
+  function spawn(x, y, boost) {
+    if (parts.length >= MAX) return;
+    var life = 32 + Math.random() * 28 * (boost ? 1.3 : 1); // frames
+    parts.push({
+      x: x + (Math.random() - 0.5) * 6,
+      y: y + 1,
+      vx: (Math.random() - 0.5) * 0.5,
+      vy: -(0.7 + Math.random() * 1.1) * (boost ? 1.2 : 1),
+      r: 3.5 + Math.random() * 3.5,
+      life: life,
+      max: life,
+      wob: Math.random() * 6.28
+    });
+  }
+
+  // colour by age: white-yellow core -> orange -> deep red, fading out
+  function colour(t, a) {
+    var r = 255, g, b;
+    if (t < 0.25) { g = 240 - t * 4 * 60; b = 170 - t * 4 * 150; }
+    else if (t < 0.6) { g = 180 - (t - 0.25) / 0.35 * 110; b = 20; }
+    else { r = 255 - (t - 0.6) / 0.4 * 80; g = 70 - (t - 0.6) / 0.4 * 50; b = 10; }
+    return 'rgba(' + (r | 0) + ',' + (g | 0) + ',' + (b | 0) + ',' + a.toFixed(3) + ')';
+  }
+
+  function frame() {
+    ctx.clearRect(0, 0, W, H);
+
+    if (active && mx >= 0) {
+      var moved = lx < 0 ? 0 : Math.min(Math.hypot(mx - lx, my - ly), 80);
+      carry += IDLE_RATE + moved * MOVE_RATE;
+      while (carry >= 1) { spawn(mx, my, moved > 2); carry -= 1; }
+      lx = mx; ly = my;
+    }
+
+    ctx.globalCompositeOperation = 'lighter';
+    for (var i = parts.length - 1; i >= 0; i--) {
+      var p = parts[i];
+      p.life -= 1;
+      if (p.life <= 0) { parts.splice(i, 1); continue; }
+      var t = 1 - p.life / p.max;          // 0 = just born, 1 = gone
+      p.wob += 0.25;
+      p.x += p.vx + Math.sin(p.wob) * 0.25;
+      p.y += p.vy;
+      p.vy *= 0.985;
+      var rad = p.r * (1 - t * 0.75);
+      var a = t < 0.1 ? t * 10 : 1 - (t - 0.1) / 0.9;
+      var g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, rad * 2.2);
+      g.addColorStop(0, colour(t, 0.9 * a));
+      g.addColorStop(0.4, colour(Math.min(t + 0.15, 1), 0.45 * a));
+      g.addColorStop(1, colour(1, 0));
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      // teardrop-ish flame: taller than wide
+      ctx.ellipse(p.x, p.y, rad * 1.4, rad * 2.2, 0, 0, 6.2832);
+      ctx.fill();
+    }
+    ctx.globalCompositeOperation = 'source-over';
+
+    if (active || parts.length) requestAnimationFrame(frame);
+    else { running = false; ctx.clearRect(0, 0, W, H); }
+  }
+
+  function start() { if (!running) { running = true; requestAnimationFrame(frame); } }
 
   document.addEventListener('pointermove', function (e) {
     if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
-    el.style.transform = 'translate3d(' + (e.clientX - HX) + 'px,' + (e.clientY - HY) + 'px,0)';
     var t = e.target && e.target.closest ? e.target : null;
-    var hide = !!(t && (t.tagName === 'IFRAME' || t.closest(TEXT)));
-    el.classList.toggle('dl-hide', hide);
-    el.classList.toggle('dl-hot', !hide && !!(t && t.closest(CLICK)));
-    el.classList.add('dl-show');
+    active = !(t && (t.tagName === 'IFRAME' || t.closest(TEXT)));
+    mx = e.clientX; my = e.clientY;
+    if (lx < 0) { lx = mx; ly = my; }
+    start();
   }, { passive: true });
 
-  // hide when the mouse leaves the window (or goes into a game iframe)
+  function stop() { active = false; lx = ly = -1; }
   document.addEventListener('mouseout', function (e) {
-    if (!e.relatedTarget || e.relatedTarget.tagName === 'IFRAME') el.classList.remove('dl-show');
+    if (!e.relatedTarget || e.relatedTarget.tagName === 'IFRAME') stop();
   });
-  window.addEventListener('blur', function () { el.classList.remove('dl-show'); });
-
-  document.addEventListener('pointerdown', function () { el.classList.add('dl-down'); }, { passive: true });
-  document.addEventListener('pointerup', function () { el.classList.remove('dl-down'); }, { passive: true });
+  window.addEventListener('blur', stop);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); });
 })();
