@@ -372,12 +372,27 @@ div.app-rtl-1eqbxal > p.app-rtl-1xdhyk6::before {
   color: transparent !important;
 }
 
-/* Animated SVG fire rising behind the header, strongest in the centre */
-[data-mj="header"] {
+/* Animated SVG fire rising behind the header, strongest in the centre.
+   Desktop: on header. Mobile/tablet: on the fixed custom-header, so it stays when the bar slides back in on scroll. */
+[data-mj="header"],
+[data-mj="custom-header"] {
   isolation: isolate !important;
 }
 
-[data-mj="header"]::before {
+@media (min-width: 993px) {
+  [data-mj="custom-header"]::before {
+    content: none !important;
+  }
+}
+
+@media (max-width: 992px) {
+  [data-mj="header"]::before {
+    content: none !important;
+  }
+}
+
+[data-mj="header"]::before,
+[data-mj="custom-header"]::before {
   content: "";
   position: absolute;
   inset: 0;
