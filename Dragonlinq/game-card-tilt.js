@@ -1,8 +1,12 @@
 /* Dragonlinq: 3D tilt on game cards that follows the mouse.
    Sets CSS variables on [data-mj="widget-game-card"] and [data-mj="game-catalog-card"]; the styling lives in dragonlinq.css.
-   Runs only on devices with a mouse/trackpad. */
+   Runs only on devices with a mouse/trackpad, and not when the visitor asks for reduced motion.
+   The card is reset when the mouse moves off it, leaves the window, or the tab loses focus. */
 (function () {
+  if (window.__dlCardTilt) return;
+  window.__dlCardTilt = true;
   if (!window.matchMedia || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var MAX = 10; // max tilt in degrees
   var SEL = '[data-mj="widget-game-card"], [data-mj="game-catalog-card"]';
@@ -13,6 +17,10 @@
     ['--dl-rx', '--dl-ry', '--dl-gx', '--dl-gy'].forEach(function (p) {
       card.style.removeProperty(p);
     });
+  }
+
+  function release() {
+    if (cur) { reset(cur); cur = null; }
   }
 
   document.addEventListener('pointermove', function (e) {
@@ -32,7 +40,10 @@
     card.style.setProperty('--dl-gy', (y * 100).toFixed(1) + '%');
   }, { passive: true });
 
-  document.addEventListener('pointerleave', function () {
-    if (cur) { reset(cur); cur = null; }
+  // Mouse left the window (no element it moved to), or into a game iframe, which gets no pointermove here.
+  document.addEventListener('mouseout', function (e) {
+    if (!e.relatedTarget || e.relatedTarget.tagName === 'IFRAME') release();
   });
+  window.addEventListener('blur', release);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) release(); });
 })();
