@@ -35,7 +35,7 @@
   var mx = -1, my = -1, lx = -1, ly = -1;
   var active = false, running = false, carry = 0;
 
-  function spawn(x, y, boost) {
+  function spawn(x, y) {
     if (parts.length >= MAX) return;
     var life = 18 + Math.random() * 14; // frames
     parts.push({
@@ -65,7 +65,7 @@
     if (active && mx >= 0) {
       var moved = lx < 0 ? 0 : Math.min(Math.hypot(mx - lx, my - ly), 40);
       carry += IDLE_RATE + moved * MOVE_RATE;
-      while (carry >= 1) { spawn(mx, my, moved > 2); carry -= 1; }
+      while (carry >= 1) { spawn(mx, my); carry -= 1; }
       lx = mx; ly = my;
     }
 
