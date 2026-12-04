@@ -436,6 +436,17 @@ img.app-ltr-1tvkieo,
   height: 24px !important;
 }
 
+/* app-ltr-1tvkieo (filter button next to search): 40x40 on desktop (993px and up) */
+@media (min-width: 993px) {
+  .app-ltr-1tvkieo {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    box-sizing: border-box !important;
+  }
+}
+
 /* Fire-coloured arrow cursor on the whole site (mouse/trackpad devices). Hotspot 2 2 = the arrow tip.
    Links/buttons fall back to the hand, other places to the normal arrow; text fields keep the text cursor.
    The site-wide arrow uses :where() (zero specificity) and no !important, so any cursor the site sets
