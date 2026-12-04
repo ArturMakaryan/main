@@ -158,9 +158,9 @@ button.app-rtl-u709y3 > * {
   display: none !important;
 }
 
-/* Balance labels: show USD instead of MAD (LTR + RTL).
-   "MAD" is pushed out of the <p> and clipped; "USD" sits in the freed space.
-   No background cover needed, so it works on the transparent/blurred header. */
+/* Balance labels: show USD instead of the site's currency symbol (LTR + RTL).
+   The text is like "₺ 100": ::first-letter shrinks the symbol to zero width,
+   and "USD" sits in the padding in front of the amount. Works for any one-character symbol (₺, $, €...). */
 span.app-ltr-0:has(> p.app-ltr-1959n0c),
 span.app-ltr-0:has(> p.app-ltr-10hdcht),
 span.app-rtl-0:has(> p.app-rtl-1959n0c),
@@ -175,9 +175,14 @@ span.app-ltr-0 > p.app-ltr-10hdcht,
 span.app-rtl-0 > p.app-rtl-1959n0c,
 span.app-rtl-0 > p.app-rtl-10hdcht {
   position: static !important;
-  overflow: hidden !important;
-  text-indent: -2.2em !important;
   white-space: nowrap !important;
+}
+
+span.app-ltr-0 > p.app-ltr-1959n0c::first-letter,
+span.app-ltr-0 > p.app-ltr-10hdcht::first-letter,
+span.app-rtl-0 > p.app-rtl-1959n0c::first-letter,
+span.app-rtl-0 > p.app-rtl-10hdcht::first-letter {
+  font-size: 0 !important;
 }
 
 span.app-ltr-0 > p.app-ltr-1959n0c::before,
@@ -188,7 +193,6 @@ span.app-rtl-0 > p.app-rtl-10hdcht::before {
   position: absolute !important;
   left: 0 !important;
   top: 0 !important;
-  text-indent: 0 !important;
 }
 
 /* Balance currency icon: always show the USD svg, whatever currency image the site sends (mad.png, try.png, ...) (LTR + RTL) */
