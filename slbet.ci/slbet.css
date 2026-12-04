@@ -24,3 +24,9 @@
   background: transparent !important;
   border: solid 1px #20cfbf !important;
 }
+
+@media (max-width: 992px) {
+  [data-mj="custom-header"] {
+    background-color: #47d4cc !important;
+  }
+}
