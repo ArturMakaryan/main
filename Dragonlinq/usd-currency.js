@@ -1,18 +1,18 @@
-/* Dragonlinq: show "USD" instead of the "TRY" currency code in site text
-   (transaction history amounts, balance-after, and anything rendered later).
-   Only the whole uppercase word TRY is changed; the ₺ symbol is handled in dragonlinq.css.
-   Watches the page, so new rows, pages and live balance updates are converted too. */
+/* Dragonlinq: show "USD" instead of Turkish lira in site text:
+   the code "TRY" (transaction history: "- 160.00 TRY") and the symbol "₺" (profile balance: "₺ 859.6").
+   Only the whole uppercase word TRY is changed. Watches the page, so new rows, pages,
+   opened panels and live balance updates are converted too. */
 (function () {
   if (window.__dlUsdCurrency) return;
   window.__dlUsdCurrency = true;
 
-  var FROM = /\bTRY\b/g;
+  var FROM = /\bTRY\b|\u20BA/g; // \u20BA = ₺
   var TO = 'USD';
   var SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 1, INPUT: 1, CODE: 1, PRE: 1 };
 
   function fixText(node) {
     var v = node.nodeValue;
-    if (v && v.indexOf('TRY') !== -1) {
+    if (v && (v.indexOf('TRY') !== -1 || v.indexOf('\u20BA') !== -1)) {
       var p = node.parentNode;
       if (p && SKIP[p.nodeName]) return;
       var n = v.replace(FROM, TO);
