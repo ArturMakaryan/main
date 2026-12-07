@@ -1,0 +1,17 @@
+html {
+  background-color: rgb(6, 14, 14) !important;
+  background-image:
+    radial-gradient(93% 100% at 49% 0%, rgba(34, 74, 74, 0.3) 0%, rgba(34, 74, 74, 0) 100%),
+    url("bg-pattern.webp") !important;
+  background-repeat: no-repeat, repeat-x !important;
+  background-size: 100% 270px, 40px auto !important;
+  background-position: 50% 0%, 0% 0% !important;
+}
+
+.css-17pv0q3 {
+  display: none !important;
+}
+
+.css-1u3sjyo {
+  display: none !important;
+}
