@@ -21,6 +21,10 @@ body::before {
   background: transparent !important;
 }
 
+.sl-navlink {
+  font-weight: 300 !important;
+}
+
 .css-17pv0q3 {
   display: none !important;
 }
