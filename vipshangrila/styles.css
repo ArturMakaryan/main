@@ -459,3 +459,9 @@ a[data-mj="game-catalog-category-slider-item"].app-ltr-g2pq53,
   -webkit-box-shadow: 0 0 0 1000px #14211a inset !important;
   box-shadow: 0 0 0 1000px #14211a inset !important;
 }
+
+/* Login/register tabs: hide Phone, keep Email */
+[role="tablist"].app-ltr-17pv0q3 > li:nth-child(2),
+[role="tablist"].app-rtl-17pv0q3 > li:nth-child(2) {
+  display: none !important;
+}
