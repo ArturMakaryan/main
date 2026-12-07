@@ -1,4 +1,9 @@
-html {
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
   background-color: rgb(6, 14, 14) !important;
   background-image:
     radial-gradient(93% 100% at 49% 0%, rgba(34, 74, 74, 0.3) 0%, rgba(34, 74, 74, 0) 100%),
