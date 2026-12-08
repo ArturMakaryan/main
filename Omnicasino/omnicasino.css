@@ -35,20 +35,3 @@ input::placeholder {
 .css-1u3sjyo {
   display: none !important;
 }
-
-[data-mj="register-button"] {
-  position: relative !important;
-}
-
-[data-mj="register-button"]::after {
-  content: "" !important;
-  position: absolute !important;
-  top: -13px !important;
-  left: 50% !important;
-  width: 80px !important;
-  height: 40px !important;
-  transform: translate(-50%, -50%) !important;
-  background: url("https://raw.githubusercontent.com/ArturMakaryan/main/refs/heads/main/assets/omnicasino-register-button.gif") no-repeat center / contain !important;
-  pointer-events: none !important;
-  z-index: 1 !important;
-}
