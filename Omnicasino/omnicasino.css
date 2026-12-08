@@ -8,11 +8,10 @@ body::before {
   inset: 0 !important;
   z-index: -1 !important;
   pointer-events: none !important;
-  background-image: url("bg-velvet.jpg") !important;
-  background-repeat: repeat !important;
-  background-size: 351px 500px !important;
-  background-position: 0% 0% !important;
-  opacity: 50% !important;
+  background-image: url("bg-casino-smoke.jpg") !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-position: center top !important;
 }
 
 .app-ltr-1ravkdf {
