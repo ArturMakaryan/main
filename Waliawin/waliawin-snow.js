@@ -10,8 +10,8 @@
   }
 
   // Tuning: flakes per 100,000 px² of screen, capped for big monitors.
-  const DENSITY = 2.2;
-  const MAX_FLAKES = 70;
+  const DENSITY = 3;
+  const MAX_FLAKES = 95;
 
   const canvas = document.createElement("canvas");
   canvas.dataset.mj = "snow";
@@ -43,7 +43,7 @@
       x: random(0, width),
       y: startAnywhere ? random(0, height) : random(-20, -4),
       radius: 0.6 + depth * 1.8,
-      speed: 14 + depth * 34 + random(-4, 4),
+      speed: 18 + depth * 42 + random(-4, 4),
       alpha: 0.25 + depth * 0.5,
       swayAmount: random(6, 18) * (0.5 + depth),
       swaySpeed: random(0.4, 1.1),
