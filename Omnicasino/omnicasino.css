@@ -35,3 +35,12 @@ input::placeholder {
 .css-1u3sjyo {
   display: none !important;
 }
+
+[data-mj="sidebar-section"] {
+  border-bottom: 1px solid rgba(217, 173, 85, 0.12) !important;
+  padding-bottom: 4px !important;
+}
+
+[data-mj="sidebar-nav-list"] {
+  gap: 4px !important;
+}
