@@ -12,6 +12,7 @@ body::before {
   background-repeat: repeat !important;
   background-size: 351px 500px !important;
   background-position: 0% 0% !important;
+  opacity: 50% !important;
 }
 
 .app-ltr-1ravkdf {
