@@ -63,6 +63,13 @@ button[name="deposit"] svg {
   font-weight: 300 !important;
 }
 
+/* All nav links */
+.sl-navlink,
+.sl-navlink p,
+.sl-navlink span {
+  font-weight: 300 !important;
+}
+
 /* Top Navigation */
 [data-mj="header-nav-list"] .sl-navlink,
 [data-mj="header-nav-list"] .sl-navlink p {
