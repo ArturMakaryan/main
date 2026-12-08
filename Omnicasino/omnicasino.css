@@ -45,7 +45,7 @@ input::placeholder {
 [data-mj="register-button"]::after {
   content: "" !important;
   position: absolute !important;
-  top: 50% !important;
+  top: -13px !important;
   left: 50% !important;
   width: 80px !important;
   height: 40px !important;
