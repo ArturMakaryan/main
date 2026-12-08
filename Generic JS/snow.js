@@ -10,8 +10,8 @@
   }
 
   // Tuning: flakes per 100,000 px² of screen, capped for big monitors.
-  const DENSITY = 4;
-  const MAX_FLAKES = 125;
+  const DENSITY = 5;
+  const MAX_FLAKES = 160;
 
   const canvas = document.createElement("canvas");
   canvas.dataset.mj = "snow";
