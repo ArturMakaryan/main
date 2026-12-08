@@ -11,9 +11,9 @@ body::before {
   background-color: rgb(22, 5, 7) !important;
   background-image:
     radial-gradient(93% 100% at 49% 0%, rgba(130, 20, 30, 0.35) 0%, rgba(130, 20, 30, 0) 100%),
-    url("bg-pattern-soft.png") !important;
-  background-repeat: no-repeat, repeat-x !important;
-  background-size: 100% 270px, 80px auto !important;
+    url("bg-velvet.jpg") !important;
+  background-repeat: no-repeat, repeat !important;
+  background-size: 100% 270px, 702px 1000px !important;
   background-position: 50% 0%, 0% 0% !important;
 }
 
