@@ -13,7 +13,7 @@ body::before {
     radial-gradient(93% 100% at 49% 0%, rgba(130, 20, 30, 0.35) 0%, rgba(130, 20, 30, 0) 100%),
     url("bg-velvet.jpg") !important;
   background-repeat: no-repeat, repeat !important;
-  background-size: 100% 270px, 702px 1000px !important;
+  background-size: 100% 270px, 351px 500px !important;
   background-position: 50% 0%, 0% 0% !important;
 }
 
