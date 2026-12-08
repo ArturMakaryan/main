@@ -12,6 +12,7 @@ body::before {
   background-repeat: no-repeat !important;
   background-size: cover !important;
   background-position: center top !important;
+  opacity: 50% !important;
 }
 
 .app-ltr-1ravkdf {
