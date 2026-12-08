@@ -44,3 +44,11 @@ input::placeholder {
 [data-mj="sidebar-nav-list"] {
   gap: 4px !important;
 }
+
+[data-mj="header"] {
+  border-bottom: 1px solid rgb(217 173 85 / 20%) !important;
+}
+
+[data-mj="sidebar"] {
+  border-left: 1px solid rgb(217 173 85 / 20%) !important;
+}
