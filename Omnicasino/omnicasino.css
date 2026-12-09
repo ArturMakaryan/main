@@ -69,3 +69,27 @@ input::placeholder {
     url("bg-velvet-tile.jpg") 0 0 / 360px 360px repeat,
     rgb(25 8 10) !important;
 }
+
+[data-mj="sidebar-section"] > a:first-child::before,
+[data-mj="sidebar-section"] > a:first-child::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 50% !important;
+  width: 8px !important;
+  height: 41px !important;
+  transform: translateY(-50%) !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 8px 41px !important;
+  pointer-events: none !important;
+}
+
+[data-mj="sidebar-section"] > a:first-child::before {
+  left: 0 !important;
+  background-image: url("sidebar-ornament-left.svg") !important;
+}
+
+[data-mj="sidebar-section"] > a:first-child::after {
+  right: 0 !important;
+  background-image: url("sidebar-ornament-right.svg") !important;
+}
