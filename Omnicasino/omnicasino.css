@@ -93,5 +93,8 @@ input::placeholder {
 
 input {
   background: rgb(255 255 255 / 6%) !important;
-  border: 1px solid #ffffff66 !important;
+}
+
+[data-mj="sidebar-section"] > a[aria-current="page"]:first-child {
+  background: url("sidebar-active-bg.png") center / cover no-repeat !important;
 }
