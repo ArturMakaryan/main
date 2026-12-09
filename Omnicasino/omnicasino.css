@@ -103,10 +103,6 @@ input::placeholder {
   background-image: url("sidebar-ornament-right.svg") !important;
 }
 
-input {
-  background: rgb(255 255 255 / 6%) !important;
-}
-
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child {
   background: url("sidebar-active-bg.png") center / cover no-repeat !important;
 }
