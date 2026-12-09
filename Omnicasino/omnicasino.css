@@ -98,3 +98,7 @@ input {
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child {
   background: url("sidebar-active-bg.png") center / cover no-repeat !important;
 }
+
+[data-mj="sidebar-section"] > a:first-child {
+  border-radius: 0 !important;
+}
