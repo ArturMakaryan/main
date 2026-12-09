@@ -50,18 +50,20 @@ input::placeholder {
 
 .app-ltr-w3xqem {
   background: transparent !important;
-  clip-path: inset(0) !important;
 }
 
+/* Copy of the page background, pinned to the screen with
+   background-attachment: fixed. No clip-path, so dropdown menus inside the
+   bar can open below it. */
 .app-ltr-w3xqem::before {
   content: "" !important;
-  position: fixed !important;
+  position: absolute !important;
   inset: 0 !important;
   z-index: -1 !important;
   pointer-events: none !important;
   background:
-    linear-gradient(rgb(25 8 10 / 50%), rgb(25 8 10 / 50%)),
-    url("bg-velvet-tile.jpg") 0 0 / 360px 360px repeat,
+    linear-gradient(rgb(25 8 10 / 50%), rgb(25 8 10 / 50%)) fixed,
+    url("bg-velvet-tile.jpg") 0 0 / 360px 360px repeat fixed,
     rgb(25 8 10) !important;
 }
 
