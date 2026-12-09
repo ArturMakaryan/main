@@ -88,3 +88,8 @@ input::placeholder {
   right: 0 !important;
   background-image: url("sidebar-ornament-right.svg") !important;
 }
+
+input {
+  background: rgb(255 255 255 / 6%) !important;
+  border: 1px solid #ffffff66 !important;
+}
