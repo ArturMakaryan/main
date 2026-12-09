@@ -70,7 +70,11 @@ input::placeholder {
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::before,
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::after,
 [data-mj="sidebar-subitem"][aria-current="page"]::before,
-[data-mj="sidebar-subitem"][aria-current="page"]::after {
+[data-mj="sidebar-subitem"][aria-current="page"]::after,
+[data-mj="sidebar-section"] > a:first-child:hover::before,
+[data-mj="sidebar-section"] > a:first-child:hover::after,
+[data-mj="sidebar-subitem"]:hover::before,
+[data-mj="sidebar-subitem"]:hover::after {
   content: "" !important;
   position: absolute !important;
   top: 50% !important;
@@ -84,13 +88,17 @@ input::placeholder {
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::before,
-[data-mj="sidebar-subitem"][aria-current="page"]::before {
+[data-mj="sidebar-subitem"][aria-current="page"]::before,
+[data-mj="sidebar-section"] > a:first-child:hover::before,
+[data-mj="sidebar-subitem"]:hover::before {
   left: 0 !important;
   background-image: url("sidebar-ornament-left.svg") !important;
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::after,
-[data-mj="sidebar-subitem"][aria-current="page"]::after {
+[data-mj="sidebar-subitem"][aria-current="page"]::after,
+[data-mj="sidebar-section"] > a:first-child:hover::after,
+[data-mj="sidebar-subitem"]:hover::after {
   right: 0 !important;
   background-image: url("sidebar-ornament-right.svg") !important;
 }
@@ -114,4 +122,10 @@ input {
 
 [data-mj="sidebar-subitem"] {
   border-radius: 0px !important;
+}
+
+/* Hover: no background colour (active items keep their velvet image). */
+[data-mj="sidebar-section"] > a:first-child:not([aria-current="page"]):hover,
+[data-mj="sidebar-subitem"]:not([aria-current="page"]):hover {
+  background: transparent !important;
 }
