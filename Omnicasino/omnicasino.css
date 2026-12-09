@@ -129,3 +129,8 @@ input {
 [data-mj="sidebar-subitem"]:not([aria-current="page"]):hover {
   background: transparent !important;
 }
+
+[data-mj="sidebar-icon"] {
+  width: 20px !important;
+  height: 20px !important;
+}
