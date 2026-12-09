@@ -82,12 +82,12 @@ input::placeholder {
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::before {
-  left: -2px !important;
+  left: 0 !important;
   background-image: url("sidebar-ornament-left.svg") !important;
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::after {
-  right: -2px !important;
+  right: 0 !important;
   background-image: url("sidebar-ornament-right.svg") !important;
 }
 
@@ -96,11 +96,7 @@ input {
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child {
-  /* 2px transparent border insets the background on all sides; padding is
-     reduced by 2px so the icon and label stay in place. */
-  border: 2px solid transparent !important;
-  padding: 0 2px 0 6px !important;
-  background: url("sidebar-active-bg.png") center / cover no-repeat padding-box !important;
+  background: url("sidebar-active-bg.png") center / cover no-repeat !important;
 }
 
 [data-mj="sidebar-section"] > a:first-child {
