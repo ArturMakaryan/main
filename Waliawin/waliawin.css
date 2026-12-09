@@ -360,13 +360,7 @@ body a {
    ========================= */
 
 [data-mj="page-content"] {
-  background:
-    radial-gradient(
-      circle at 50% 0%,
-      rgba(var(--waliawin-ambient-rgb), 0.12),
-      transparent 34%
-    ),
-    linear-gradient(180deg, var(--waliawin-bg) 0%, var(--waliawin-bg-deep) 100%) !important;
+  background: #151e27 !important;
   color: var(--waliawin-text) !important;
 }
 
@@ -399,7 +393,7 @@ html body [data-mj="game-catalog-layout"]
   inset: 0 !important;
   z-index: -1 !important;
   pointer-events: none !important;
-  background: linear-gradient(180deg, var(--waliawin-bg) 0%, var(--waliawin-bg-deep) 100%) !important;
+  background: #151e27 !important;
 }
 
 [data-mj="widget-multi-banner-item"],
