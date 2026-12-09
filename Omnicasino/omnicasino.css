@@ -109,5 +109,5 @@ input {
 
 [data-mj="sidebar-subitem"][aria-current="page"] {
   border-radius: 0 !important;
-  background: url("sidebar-subitem-active-bg.png") center / cover no-repeat !important;
+  background: url("sidebar-active-bg.png") center / cover no-repeat !important;
 }
