@@ -368,14 +368,6 @@ body a {
   gap: 8px !important;
 }
 
-/* Clear the catalog surfaces. */
-html body [data-mj="game-catalog-layout"],
-html body [data-mj="game-catalog-layout"] [data-mj="game-catalog-right-section"] {
-  background: transparent !important;
-  background-color: transparent !important;
-  background-image: none !important;
-}
-
 [data-mj="widget-multi-banner-item"],
 [data-mj="widget-banner-link"],
 [data-mj="widget-game-slider-slide"],
