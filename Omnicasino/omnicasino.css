@@ -68,7 +68,9 @@ input::placeholder {
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::before,
-[data-mj="sidebar-section"] > a[aria-current="page"]:first-child::after {
+[data-mj="sidebar-section"] > a[aria-current="page"]:first-child::after,
+[data-mj="sidebar-subitem"][aria-current="page"]::before,
+[data-mj="sidebar-subitem"][aria-current="page"]::after {
   content: "" !important;
   position: absolute !important;
   top: 50% !important;
@@ -81,12 +83,14 @@ input::placeholder {
   pointer-events: none !important;
 }
 
-[data-mj="sidebar-section"] > a[aria-current="page"]:first-child::before {
+[data-mj="sidebar-section"] > a[aria-current="page"]:first-child::before,
+[data-mj="sidebar-subitem"][aria-current="page"]::before {
   left: 0 !important;
   background-image: url("sidebar-ornament-left.svg") !important;
 }
 
-[data-mj="sidebar-section"] > a[aria-current="page"]:first-child::after {
+[data-mj="sidebar-section"] > a[aria-current="page"]:first-child::after,
+[data-mj="sidebar-subitem"][aria-current="page"]::after {
   right: 0 !important;
   background-image: url("sidebar-ornament-right.svg") !important;
 }
@@ -101,4 +105,9 @@ input {
 
 [data-mj="sidebar-section"] > a:first-child {
   border-radius: 0 !important;
+}
+
+[data-mj="sidebar-subitem"][aria-current="page"] {
+  border-radius: 0 !important;
+  background: url("sidebar-subitem-active-bg.png") center / cover no-repeat !important;
 }
