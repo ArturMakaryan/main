@@ -8,10 +8,10 @@ body::before {
   inset: 0 !important;
   z-index: -1 !important;
   pointer-events: none !important;
-  background-image: url("bg-spotlight.webp") !important;
-  background-repeat: no-repeat !important;
-  background-size: cover !important;
-  background-position: center top !important;
+  background-image: url("bg-velvet-tile.jpg") !important;
+  background-repeat: repeat !important;
+  background-size: 360px 360px !important;
+  background-position: 0 0 !important;
   opacity: 50% !important;
 }
 
@@ -66,6 +66,6 @@ input::placeholder {
   pointer-events: none !important;
   background:
     linear-gradient(rgb(25 8 10 / 50%), rgb(25 8 10 / 50%)),
-    url("bg-spotlight.webp") center top / cover no-repeat,
+    url("bg-velvet-tile.jpg") 0 0 / 360px 360px repeat,
     rgb(25 8 10) !important;
 }
