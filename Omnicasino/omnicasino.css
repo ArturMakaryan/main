@@ -130,3 +130,8 @@ input::placeholder {
   width: 20px !important;
   height: 20px !important;
 }
+
+[data-mj="sidebar-special-button"],
+[data-mj="sidebar-special-button"] a:first-of-type {
+  height: 72px !important;
+}
