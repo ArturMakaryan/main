@@ -385,10 +385,16 @@ html body [data-mj="game-catalog-layout"]
   background-image: none !important;
 }
 
-/* Catalog bar scrolls with the page, so games never pass under it. */
+/* The catalog bar stays sticky with no background; the game list scrolls in
+   its own box below it (header 128px + bar 120px), so games never pass under
+   the bar. Desktop only: the mobile layout has no sticky bar. */
 html body [data-mj="game-catalog-layout"]
-  [data-mj="game-catalog-right-section"] > .app-ltr-179c8p6 {
-  position: static !important;
+  [data-mj="game-catalog-right-section"]
+  > .app-ltr-179c8p6
+  + [data-mj="game-catalog-list-wrapper"] {
+  max-height: calc(100vh - 248px) !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain !important;
 }
 
 [data-mj="widget-multi-banner-item"],
