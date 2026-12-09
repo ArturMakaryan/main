@@ -8,7 +8,7 @@ body::before {
   inset: 0 !important;
   z-index: -1 !important;
   pointer-events: none !important;
-  background-image: url("bg-casino-smoke.jpg") !important;
+  background-image: url("bg-spotlight.webp") !important;
   background-repeat: no-repeat !important;
   background-size: cover !important;
   background-position: center top !important;
@@ -66,6 +66,6 @@ input::placeholder {
   pointer-events: none !important;
   background:
     linear-gradient(rgb(25 8 10 / 50%), rgb(25 8 10 / 50%)),
-    url("bg-casino-smoke.jpg") center top / cover no-repeat,
+    url("bg-spotlight.webp") center top / cover no-repeat,
     rgb(25 8 10) !important;
 }
