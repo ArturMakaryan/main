@@ -111,3 +111,7 @@ input {
   border-radius: 0 !important;
   background: url("sidebar-active-bg.png") center / cover no-repeat !important;
 }
+
+[data-mj="sidebar-subitem"] {
+  border-radius: 0px !important;
+}
