@@ -54,6 +54,11 @@ input::placeholder {
   padding-right: 8px !important;
 }
 
+/* Mobile logo link (the site caps it at 56px). */
+[data-mj="logo"].app-ltr-wz10jn {
+  max-width: 68px !important;
+}
+
 [data-mj="header"] {
   border-bottom: 1px solid rgb(217 173 85 / 20%) !important;
 }
