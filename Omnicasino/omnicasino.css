@@ -8,11 +8,17 @@ body::before {
   inset: 0 !important;
   z-index: -1 !important;
   pointer-events: none !important;
-  background-image: url("bg-velvet-tile.jpg") !important;
-  background-repeat: repeat !important;
-  background-size: 360px 360px !important;
-  background-position: 0 0 !important;
+  background-image: url("bg-red-glow-desktop.jpg") !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-position: center !important;
   opacity: 50% !important;
+}
+
+@media (max-width: 992px) {
+  body::before {
+    background-image: url("bg-red-glow-mobile.jpg") !important;
+  }
 }
 
 .app-ltr-1ravkdf {
