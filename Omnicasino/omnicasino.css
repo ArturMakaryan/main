@@ -191,6 +191,16 @@ input::placeholder {
   padding: 0px 14px !important;
 }
 
+/* Desktop slider items, default state only (not hover, not active): muted
+   text and icon. The icon span is a mask coloured by background-color. */
+[data-mj="game-catalog-category-slider-list"] [data-mj="game-catalog-category-slider-item"]:not(:hover):not(.app-ltr-1c559xm):not(.app-ltr-19fzp5j) {
+  color: #9d8082 !important;
+}
+
+[data-mj="game-catalog-category-slider-list"] [data-mj="game-catalog-category-slider-item"]:not(:hover):not(.app-ltr-1c559xm):not(.app-ltr-19fzp5j) > span:first-child {
+  background-color: rgb(157 128 130) !important;
+}
+
 /* Active: only marked by its class (no aria-current). The hashed class
    changes when the site theme changes, so update these when it stops
    working (desktop: 1c559xm -> 19fzp5j on 2026-12-10). Kept after hover so
