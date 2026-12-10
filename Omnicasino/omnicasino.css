@@ -294,8 +294,7 @@ button.sl-icon[name="search"]:disabled,
 }
 
 /* PLAY / DEMO button labels in the hover overlay. */
-[data-mj="widget-game-card"] span.app-ltr-gvln5a,
-[data-mj="widget-game-card"] > div button > span > span {
+[data-mj="widget-game-card"] span.app-ltr-gvln5a {
   color: #ffffff !important;
 }
 
