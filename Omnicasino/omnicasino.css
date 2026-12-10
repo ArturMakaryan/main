@@ -187,6 +187,10 @@ input::placeholder {
   box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
 }
 
+[data-mj="game-catalog-mobile-category-chip"] {
+  padding: 0px 14px !important;
+}
+
 /* Active: only marked by its class (no aria-current). The hashed class
    changes when the site theme changes, so update these when it stops
    working (desktop: 1c559xm -> 19fzp5j on 2026-12-10). Kept after hover so
