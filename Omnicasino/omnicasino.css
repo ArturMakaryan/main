@@ -62,15 +62,6 @@ input::placeholder {
   border: 1px solid rgb(217 173 85 / 20%) !important;
 }
 
-[data-mj="login-button"] {
-  border: 1px solid #ffcb7f69 !important;
-  background: none !important;
-}
-
-[data-mj="login-button"]:hover {
-  background: #ffffff1a !important;
-}
-
 .app-ltr-1wcaknn {
   padding: 0 !important;
 }
@@ -217,11 +208,12 @@ input::placeholder {
 /* Slider arrows (banner, game sliders, top providers, collections) and the
    top providers "Show All" button, desktop and mobile. Matched by name/state,
    not the hashed classes (Show All is app-ltr-1jb0zkj desktop /
-   app-ltr-1p8krop mobile, but those classes are shared with the login
-   button). Same palette as the category items. */
+   app-ltr-1p8krop mobile, classes shared with the login button). The login
+   button uses the same styles. Same palette as the category items. */
 button.sl-icon[name="arrow_left"],
 button.sl-icon[name="arrow_right"],
-[data-mj="widget-top-providers"] button:not(.sl-icon) {
+[data-mj="widget-top-providers"] button:not(.sl-icon),
+[data-mj="login-button"] {
   background: rgb(65 37 41 / 50%) !important;
   box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
   color: #ffffff !important;
@@ -229,14 +221,16 @@ button.sl-icon[name="arrow_right"],
 
 button.sl-icon[name="arrow_left"]:hover:not(:disabled),
 button.sl-icon[name="arrow_right"]:hover:not(:disabled),
-[data-mj="widget-top-providers"] button:not(.sl-icon):hover:not(:disabled) {
+[data-mj="widget-top-providers"] button:not(.sl-icon):hover:not(:disabled),
+[data-mj="login-button"]:hover {
   background: #765659 !important;
   box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
 }
 
 button.sl-icon[name="arrow_left"]:disabled,
 button.sl-icon[name="arrow_right"]:disabled,
-[data-mj="widget-top-providers"] button:not(.sl-icon):disabled {
+[data-mj="widget-top-providers"] button:not(.sl-icon):disabled,
+[data-mj="login-button"]:disabled {
   background: #3d2325 !important;
   box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
   color: #765659 !important;
