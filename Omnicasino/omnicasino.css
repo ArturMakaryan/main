@@ -246,6 +246,7 @@ input::placeholder {
 button.sl-icon[name="arrow_left"],
 button.sl-icon[name="arrow_right"],
 button.sl-icon[name="search"],
+.sl-icon.app-ltr-1kcnruu,
 [data-mj="widget-top-providers"] button:not(.sl-icon),
 [data-mj="login-button"] {
   background: #471b1e !important;
@@ -256,6 +257,7 @@ button.sl-icon[name="search"],
 button.sl-icon[name="arrow_left"]:hover:not(:disabled),
 button.sl-icon[name="arrow_right"]:hover:not(:disabled),
 button.sl-icon[name="search"]:hover:not(:disabled),
+.sl-icon.app-ltr-1kcnruu:hover:not(:disabled),
 [data-mj="widget-top-providers"] button:not(.sl-icon):hover:not(:disabled),
 [data-mj="login-button"]:hover {
   background: #765659 !important;
@@ -265,6 +267,7 @@ button.sl-icon[name="search"]:hover:not(:disabled),
 button.sl-icon[name="arrow_left"]:disabled,
 button.sl-icon[name="arrow_right"]:disabled,
 button.sl-icon[name="search"]:disabled,
+.sl-icon.app-ltr-1kcnruu:disabled,
 [data-mj="widget-top-providers"] button:not(.sl-icon):disabled,
 [data-mj="login-button"]:disabled {
   background: #3d2325 !important;
