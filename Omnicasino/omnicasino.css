@@ -280,6 +280,12 @@ button.sl-icon[name="search"]:disabled,
   font-weight: 300 !important;
 }
 
+/* PLAY / DEMO button labels in the hover overlay. */
+[data-mj="widget-game-card"] span.app-ltr-gvln5a,
+[data-mj="widget-game-card"] > div button > span > span {
+  color: #ffffff !important;
+}
+
 [data-mj="widget-game-card"]:hover > img {
   opacity: 0.5 !important;
   filter: blur(5px) !important;
