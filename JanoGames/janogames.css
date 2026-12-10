@@ -233,3 +233,7 @@ button[data-mj="game-catalog-mobile-search-toggle"].sl-icon {
 .app-ltr-1jp2anc {
   padding: 20px 20px 14px !important;
 }
+
+[data-mj="auth-modal"] .app-ltr-17pv0q3 {
+  display: none !important;
+}
