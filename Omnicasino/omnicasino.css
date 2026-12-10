@@ -213,3 +213,26 @@ input::placeholder {
   color: #ffcb7f !important;
   box-shadow: inset 0 0 0 1px #ffcb7f !important;
 }
+
+/* Slider arrows (banner, game sliders, top providers, collections), desktop
+   and mobile. Matched by name/state, not the hashed classes. Same palette as
+   the category items. */
+button.sl-icon[name="arrow_left"],
+button.sl-icon[name="arrow_right"] {
+  background: #3d2325 !important;
+  box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
+  color: #ffffff !important;
+}
+
+button.sl-icon[name="arrow_left"]:hover:not(:disabled),
+button.sl-icon[name="arrow_right"]:hover:not(:disabled) {
+  background: #765659 !important;
+  box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
+}
+
+button.sl-icon[name="arrow_left"]:disabled,
+button.sl-icon[name="arrow_right"]:disabled {
+  background: #3d2325 !important;
+  box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
+  color: #765659 !important;
+}
