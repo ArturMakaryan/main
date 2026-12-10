@@ -67,6 +67,10 @@ input::placeholder {
   background: none !important;
 }
 
+[data-mj="login-button"]:hover {
+  background: #ffffff1a !important;
+}
+
 .app-ltr-1wcaknn {
   padding: 0 !important;
 }
