@@ -54,6 +54,10 @@ input::placeholder {
   border-inline-end: 1px solid rgb(217 173 85 / 20%);
 }
 
+[data-mj="widget-top-providers-item"] {
+  border: 1px solid rgb(217 173 85 / 20%) !important;
+}
+
 .app-ltr-w3xqem,
 .app-ltr-1ns88nq {
   background: transparent !important;
