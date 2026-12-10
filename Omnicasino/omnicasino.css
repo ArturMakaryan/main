@@ -122,7 +122,8 @@ input::placeholder {
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child {
-  background: url("sidebar-active-bg.png") center / cover no-repeat !important;
+  background: none !important;
+  background-color: #ffcb7f1a !important;
 }
 
 [data-mj="sidebar-section"] > a:first-child {
@@ -139,7 +140,7 @@ input::placeholder {
   border-radius: 0px !important;
 }
 
-/* Hover: no background colour (active items keep their velvet image). */
+/* Hover: no background colour (active items keep their #ffcb7f1a fill). */
 [data-mj="sidebar-section"] > a:first-child:not([aria-current="page"]):hover,
 [data-mj="sidebar-subitem"]:not([aria-current="page"]):hover {
   background: transparent !important;
