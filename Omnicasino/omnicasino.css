@@ -29,6 +29,10 @@ body::before {
   font-weight: 300 !important;
 }
 
+[data-mj="account-menu"] .sl-navlink {
+  font-size: 14px !important;
+}
+
 input,
 input::placeholder {
   font-weight: 300 !important;
