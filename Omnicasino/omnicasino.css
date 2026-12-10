@@ -179,3 +179,33 @@ input::placeholder {
   width: 20px !important;
   height: 20px !important;
 }
+
+/* Game catalog category items: desktop slider items and mobile chips.
+   The site draws their outline with box-shadow (border: 0), so the 1px
+   border is an inset box-shadow too: no size shift. */
+[data-mj="game-catalog-category-slider-item"],
+[data-mj="game-catalog-mobile-category-chip"] {
+  background-color: #3d2325 !important;
+  box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
+}
+
+[data-mj="game-catalog-category-slider-item"]:hover,
+[data-mj="game-catalog-mobile-category-chip"]:hover {
+  background-color: #765659 !important;
+  box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
+}
+
+/* Active: only marked by its class (no aria-current). Kept after hover so
+   it wins on hover too. */
+[data-mj="game-catalog-category-slider-item"].app-ltr-1c559xm,
+[data-mj="game-catalog-mobile-category-chip"].app-ltr-1ujxpsp {
+  background: radial-gradient(
+    ellipse 50% 100% at 50% 100%,
+    #b62926 0%,
+    #521413 50%,
+    #300b0a 75%,
+    #300d10 100%
+  ) !important;
+  color: #ffcb7f !important;
+  box-shadow: inset 0 0 0 1px #ffcb7f !important;
+}
