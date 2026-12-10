@@ -50,6 +50,10 @@ input::placeholder {
   gap: 4px !important;
 }
 
+[data-mj="logo"] {
+  padding-right: 8px !important;
+}
+
 [data-mj="header"] {
   border-bottom: 1px solid rgb(217 173 85 / 20%) !important;
 }
