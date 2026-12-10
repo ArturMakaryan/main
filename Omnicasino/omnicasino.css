@@ -232,9 +232,11 @@ input::placeholder {
    top providers "Show All" button, desktop and mobile. Matched by name/state,
    not the hashed classes (Show All is app-ltr-1jb0zkj desktop /
    app-ltr-1p8krop mobile, classes shared with the login button). The login
-   button uses the same styles. Same palette as the category items. */
+   button and the header search button (app-ltr-1kcnruu) use the same
+   styles. Same palette as the category items. */
 button.sl-icon[name="arrow_left"],
 button.sl-icon[name="arrow_right"],
+button.sl-icon[name="search"],
 [data-mj="widget-top-providers"] button:not(.sl-icon),
 [data-mj="login-button"] {
   background: #471b1e !important;
@@ -244,6 +246,7 @@ button.sl-icon[name="arrow_right"],
 
 button.sl-icon[name="arrow_left"]:hover:not(:disabled),
 button.sl-icon[name="arrow_right"]:hover:not(:disabled),
+button.sl-icon[name="search"]:hover:not(:disabled),
 [data-mj="widget-top-providers"] button:not(.sl-icon):hover:not(:disabled),
 [data-mj="login-button"]:hover {
   background: #765659 !important;
@@ -252,6 +255,7 @@ button.sl-icon[name="arrow_right"]:hover:not(:disabled),
 
 button.sl-icon[name="arrow_left"]:disabled,
 button.sl-icon[name="arrow_right"]:disabled,
+button.sl-icon[name="search"]:disabled,
 [data-mj="widget-top-providers"] button:not(.sl-icon):disabled,
 [data-mj="login-button"]:disabled {
   background: #3d2325 !important;
