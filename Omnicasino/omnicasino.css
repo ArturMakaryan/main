@@ -289,13 +289,7 @@ button.sl-icon[name="search"]:disabled,
 
 /* Not found on the live site on 2026-12-10; added on request. */
 [data-mj="widget-game-card"] .app-ltr-1jwoud {
-  color: #ffffff !important;
   font-weight: 300 !important;
-}
-
-/* PLAY / DEMO button labels in the hover overlay. */
-[data-mj="widget-game-card"] span.app-ltr-gvln5a {
-  color: #ffffff !important;
 }
 
 [data-mj="widget-game-card"]:hover > img {
