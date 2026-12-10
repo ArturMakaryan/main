@@ -233,7 +233,7 @@ button.sl-icon[name="arrow_left"],
 button.sl-icon[name="arrow_right"],
 [data-mj="widget-top-providers"] button:not(.sl-icon),
 [data-mj="login-button"] {
-  background: rgb(65 37 41 / 50%) !important;
+  background: #471b1e !important;
   box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
   color: #ffffff !important;
 }
