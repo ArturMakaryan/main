@@ -187,6 +187,7 @@ input::placeholder {
 [data-mj="game-catalog-mobile-category-chip"] {
   background-color: #3d2325 !important;
   box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
+  font-weight: 300 !important;
 }
 
 [data-mj="game-catalog-category-slider-item"]:hover,
@@ -195,9 +196,12 @@ input::placeholder {
   box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
 }
 
-/* Active: only marked by its class (no aria-current). Kept after hover so
+/* Active: only marked by its class (no aria-current). The hashed class
+   changes when the site theme changes, so update these when it stops
+   working (desktop: 1c559xm -> 19fzp5j on 2026-12-10). Kept after hover so
    it wins on hover too. */
 [data-mj="game-catalog-category-slider-item"].app-ltr-1c559xm,
+[data-mj="game-catalog-category-slider-item"].app-ltr-19fzp5j,
 [data-mj="game-catalog-mobile-category-chip"].app-ltr-1ujxpsp {
   background: radial-gradient(
     ellipse 50% 100% at 50% 100%,
