@@ -21,8 +21,7 @@ body::before {
   }
 }
 
-.app-ltr-1ravkdf,
-.app-ltr-1ns88nq {
+.app-ltr-1ravkdf {
   background: transparent !important;
 }
 
@@ -55,14 +54,16 @@ input::placeholder {
   border-inline-end: 1px solid rgb(217 173 85 / 20%);
 }
 
-.app-ltr-w3xqem {
+.app-ltr-w3xqem,
+.app-ltr-1ns88nq {
   background: transparent !important;
 }
 
 /* Copy of the page background, pinned to the screen with
    background-attachment: fixed. No clip-path, so dropdown menus inside the
    bar can open below it. */
-.app-ltr-w3xqem::before {
+.app-ltr-w3xqem::before,
+.app-ltr-1ns88nq::before {
   content: "" !important;
   position: absolute !important;
   inset: 0 !important;
@@ -70,8 +71,18 @@ input::placeholder {
   pointer-events: none !important;
   background:
     linear-gradient(rgb(25 8 10 / 50%), rgb(25 8 10 / 50%)) fixed,
-    url("bg-velvet-tile.jpg") 0 0 / 360px 360px repeat fixed,
+    url("bg-red-glow-desktop.jpg") center / cover no-repeat fixed,
     rgb(25 8 10) !important;
+}
+
+@media (max-width: 992px) {
+  .app-ltr-w3xqem::before,
+  .app-ltr-1ns88nq::before {
+    background:
+      linear-gradient(rgb(25 8 10 / 50%), rgb(25 8 10 / 50%)) fixed,
+      url("bg-red-glow-mobile.jpg") center / cover no-repeat fixed,
+      rgb(25 8 10) !important;
+  }
 }
 
 [data-mj="sidebar-section"] > a[aria-current="page"]:first-child::before,
