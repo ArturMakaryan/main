@@ -214,24 +214,29 @@ input::placeholder {
   box-shadow: inset 0 0 0 1px #ffcb7f !important;
 }
 
-/* Slider arrows (banner, game sliders, top providers, collections), desktop
-   and mobile. Matched by name/state, not the hashed classes. Same palette as
-   the category items. */
+/* Slider arrows (banner, game sliders, top providers, collections) and the
+   top providers "Show All" button, desktop and mobile. Matched by name/state,
+   not the hashed classes (Show All is app-ltr-1jb0zkj desktop /
+   app-ltr-1p8krop mobile, but those classes are shared with the login
+   button). Same palette as the category items. */
 button.sl-icon[name="arrow_left"],
-button.sl-icon[name="arrow_right"] {
+button.sl-icon[name="arrow_right"],
+[data-mj="widget-top-providers"] button:not(.sl-icon) {
   background: rgb(65 37 41 / 50%) !important;
   box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
   color: #ffffff !important;
 }
 
 button.sl-icon[name="arrow_left"]:hover:not(:disabled),
-button.sl-icon[name="arrow_right"]:hover:not(:disabled) {
+button.sl-icon[name="arrow_right"]:hover:not(:disabled),
+[data-mj="widget-top-providers"] button:not(.sl-icon):hover:not(:disabled) {
   background: #765659 !important;
   box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
 }
 
 button.sl-icon[name="arrow_left"]:disabled,
-button.sl-icon[name="arrow_right"]:disabled {
+button.sl-icon[name="arrow_right"]:disabled,
+[data-mj="widget-top-providers"] button:not(.sl-icon):disabled {
   background: #3d2325 !important;
   box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
   color: #765659 !important;
