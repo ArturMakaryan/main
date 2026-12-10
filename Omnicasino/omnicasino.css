@@ -119,7 +119,8 @@ input::placeholder {
 
 [data-mj="sidebar-subitem"][aria-current="page"] {
   border-radius: 0 !important;
-  background: url("sidebar-active-bg.png") center / cover no-repeat !important;
+  background: none !important;
+  background-color: #ffcb7f1a !important;
 }
 
 [data-mj="sidebar-subitem"] {
