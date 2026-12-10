@@ -201,6 +201,11 @@ input::placeholder {
   background-color: #ddc3c5 !important;
 }
 
+/* Mobile chips, default state only: muted icon (active is app-ltr-1ujxpsp). */
+[data-mj="game-catalog-mobile-category-chip"]:not(:hover):not(.app-ltr-1ujxpsp) > span:first-child {
+  background-color: rgb(157 128 130) !important;
+}
+
 /* Active: only marked by its class (no aria-current). The hashed class
    changes when the site theme changes, so update these when it stops
    working (desktop: 1c559xm -> 19fzp5j on 2026-12-10). Kept after hover so
