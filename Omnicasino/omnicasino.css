@@ -186,7 +186,7 @@ input::placeholder {
 [data-mj="game-catalog-category-slider-item"],
 [data-mj="game-catalog-mobile-category-chip"] {
   background-color: #3d2325 !important;
-  box-shadow: inset 0 0 0 1px #ffcb7f80 !important;
+  box-shadow: inset 0 0 0 1px #ffcb7f29 !important;
   font-weight: 300 !important;
 }
 
