@@ -58,6 +58,11 @@ input::placeholder {
   border: 1px solid rgb(217 173 85 / 20%) !important;
 }
 
+[data-mj="login-button"] {
+  border: 1px solid #ffcb7f69 !important;
+  background: none !important;
+}
+
 .app-ltr-w3xqem,
 .app-ltr-1ns88nq {
   background: transparent !important;
