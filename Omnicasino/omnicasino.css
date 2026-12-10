@@ -272,4 +272,5 @@ button.sl-icon[name="search"]:disabled,
 
 [data-mj="widget-game-card"]:hover > img {
   opacity: 0.5 !important;
+  filter: blur(14px) !important;
 }
