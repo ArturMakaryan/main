@@ -59,7 +59,7 @@ input {
   font-weight: 500;
   font-size: 14px;
   line-height: 1;
-  color: inherit;
+  color: #000000;
 }
 
 [data-mj="header-right"] .sl-select__single-value div:has(> img[src="/flags/GB.svg"])::after {
@@ -67,5 +67,27 @@ input {
 }
 
 [data-mj="header-right"] .sl-select__single-value div:has(> img[src="/flags/FR.svg"])::after {
+  content: "FR";
+}
+
+/* Sidebar + mobile burger menu language select: hide flags */
+[data-mj="sidebar-language"] > img[src^="/flags/"],
+[role="menuitemradio"][lang] > img[src^="/flags/"] {
+  display: none !important;
+}
+
+/* Show text instead of the sidebar flag */
+[data-mj="sidebar-language"]:has(> img[src^="/flags/"])::after {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1;
+  color: #ffffff;
+}
+
+[data-mj="sidebar-language"]:has(> img[src="/flags/GB.svg"])::after {
+  content: "EN";
+}
+
+[data-mj="sidebar-language"]:has(> img[src="/flags/FR.svg"])::after {
   content: "FR";
 }
