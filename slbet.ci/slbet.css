@@ -30,3 +30,11 @@
     background-color: #47d4cc !important;
   }
 }
+
+[data-mj="register-button"] {
+  background-color: #ffffff !important;
+}
+
+input {
+  font-weight: 300 !important;
+}
