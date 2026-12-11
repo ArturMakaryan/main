@@ -95,3 +95,9 @@ input {
 [data-mj="custom-header"] .sl-select__control {
   border-color: #000000 !important;
 }
+
+[data-mj="game-catalog-mobile-category-chip"] {
+  font-weight: 300 !important;
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+}
