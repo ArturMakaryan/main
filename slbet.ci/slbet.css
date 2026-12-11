@@ -91,3 +91,7 @@ input {
 [data-mj="sidebar-language"]:has(> img[src="/flags/FR.svg"])::after {
   content: "FR";
 }
+
+[data-mj="custom-header"] .sl-select__control {
+  border-color: #000000 !important;
+}
