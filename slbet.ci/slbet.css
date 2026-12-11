@@ -33,6 +33,15 @@
 
 [data-mj="register-button"] {
   background-color: #ffffff !important;
+  transition: background-color 0.2s ease, transform 0.1s ease !important;
+}
+
+[data-mj="register-button"]:hover {
+  background-color: #dfe8e7 !important;
+}
+
+[data-mj="register-button"]:active {
+  transform: scale(0.97) !important;
 }
 
 input {
