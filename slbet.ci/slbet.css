@@ -47,3 +47,25 @@
 input {
   font-weight: 300 !important;
 }
+
+/* Header language select: hide flags */
+[data-mj="header-right"] .sl-select__menu img[src^="/flags/"],
+[data-mj="header-right"] .sl-select__single-value img[src^="/flags/"] {
+  display: none !important;
+}
+
+/* Show text instead of the selected flag */
+[data-mj="header-right"] .sl-select__single-value div:has(> img[src^="/flags/"])::after {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1;
+  color: inherit;
+}
+
+[data-mj="header-right"] .sl-select__single-value div:has(> img[src="/flags/GB.svg"])::after {
+  content: "EN";
+}
+
+[data-mj="header-right"] .sl-select__single-value div:has(> img[src="/flags/FR.svg"])::after {
+  content: "FR";
+}
