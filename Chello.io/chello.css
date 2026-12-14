@@ -62,3 +62,23 @@
 input {
   font-weight: 300 !important;
 }
+
+/* Mobile game search, provider input and select - default state */
+[data-mj="game-catalog-mobile-search"],
+[data-mj="game-catalog-mobile-provider-input"],
+.sl-select__control {
+  background-color: #1D1E5D !important;
+  border: 1px solid #242667 !important;
+  box-shadow: none !important;
+}
+
+/* Focus state */
+[data-mj="game-catalog-mobile-search"]:focus,
+[data-mj="game-catalog-mobile-provider-input"]:focus,
+.sl-select__control--is-focused,
+.sl-select__control:focus-within {
+  background-color: #1D1E5D !important;
+  border-color: #ECC83B !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
