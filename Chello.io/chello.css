@@ -133,7 +133,9 @@ input[placeholder="Provider Search"]:focus,
 button[aria-label="arrow_left"],
 button[aria-label="arrow_right"],
 .app-ltr-1n4nxm9,
-.app-rtl-1n4nxm9 {
+.app-rtl-1n4nxm9,
+.sl-icon.app-ltr-e97qum,
+.sl-icon.app-rtl-e97qum {
   border: 1px solid #ffffff1a !important;
 }
 
