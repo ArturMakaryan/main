@@ -90,12 +90,8 @@ input {
   gap: 8px !important;
 }
 
-/* Mobile bottom nav: floating rounded bar */
+/* Mobile bottom nav: rounded bar */
 [data-mj="bottom-nav"] > div {
-  left: 8px !important;
-  right: 8px !important;
-  bottom: 8px !important;
-  width: auto !important;
   border-radius: 16px !important;
 }
 
