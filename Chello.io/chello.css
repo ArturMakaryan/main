@@ -3,38 +3,50 @@
 /* Game category tabs (All Games / Top Games / Buy Bonus ...) - default state */
 [data-mj="game-catalog-category-slider-item"],
 [data-mj="game-catalog-mobile-category-chip"] {
+  position: relative !important;
   display: inline-flex !important;
   align-items: center !important;
   gap: 6px !important;
   height: 40px !important;
   padding: 0 18px !important;
-  border: 1px solid transparent !important;
-  border-radius: 999px !important;
-  /* fill on padding-box, white gradient border on border-box */
-  background:
-    linear-gradient(180deg, #232a63 0%, #181d4a 100%) padding-box,
-    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.06) 100%) border-box !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  border: 0 !important;
+  border-radius: 40px !important;
+  background: linear-gradient(180deg, #232a63 0%, #181d4a 100%) !important;
+  box-shadow: inset 0 -1px 6px 0 rgba(0, 0, 0, 0.25) !important;
   color: #ffffff !important;
   font-size: 14px !important;
   font-weight: 500 !important;
   white-space: nowrap !important;
-  transition: background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
+  transition: background 0.2s ease !important;
+}
+
+/* Border: two white radial gradients (Figma DS-2 node 36570:1934 stroke),
+   lit at top-left and bottom-left, no border on left-centre and right side.
+   Drawn on a 1px ring masked out of the middle. */
+[data-mj="game-catalog-category-slider-item"]::before,
+[data-mj="game-catalog-mobile-category-chip"]::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  padding: 1px !important;
+  border-radius: inherit !important;
+  background:
+    radial-gradient(24.5% 142% at 17.6% -41.4%, #ffffff 0%, rgba(255, 255, 255, 0) 100%),
+    radial-gradient(38% 109% at 13.8% 108.6%, #ffffff 0%, rgba(255, 255, 255, 0) 100%) !important;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
+  -webkit-mask-composite: xor !important;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
+  pointer-events: none !important;
 }
 
 [data-mj="game-catalog-category-slider-item"]:hover,
 [data-mj="game-catalog-mobile-category-chip"]:hover {
-  background:
-    linear-gradient(180deg, #2a3275 0%, #1d2357 100%) padding-box,
-    linear-gradient(180deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.12) 100%) border-box !important;
+  background: linear-gradient(180deg, #2a3275 0%, #1d2357 100%) !important;
 }
 
-/* Game category tabs - active state */
+/* Game category tabs - active state (Figma DS-2 node 36570:1934 fill) */
 [data-mj="game-catalog-category-slider-item"]:is(.app-ltr-dr9wcw, .app-rtl-dr9wcw),
 [data-mj="game-catalog-mobile-category-chip"]:is(.app-ltr-2h2gey, .app-rtl-2h2gey) {
-  /* Figma DS-2 node 36570:1934 */
-  border: 1px solid #ffffff !important;
   background: linear-gradient(180deg, #5b74ff 0%, #3049e6 100%) !important;
-  box-shadow: inset 0 -1px 6px 0 rgba(0, 0, 0, 0.25) !important;
   color: #ffffff !important;
 }
