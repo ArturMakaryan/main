@@ -150,6 +150,11 @@ button[aria-label="arrow_right"],
   padding: 12px !important;
 }
 
+.app-ltr-5ydy91,
+.app-rtl-5ydy91 {
+  padding: 16px !important;
+}
+
 /* Nav links */
 .sl-navlink {
   font-weight: 300 !important;
