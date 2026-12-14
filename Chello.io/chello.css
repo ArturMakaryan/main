@@ -1,6 +1,6 @@
 /* Chello.io custom styles */
 
-/* Game category tabs (Popular / New / Recommended / Favourites) - default state */
+/* Game category tabs (All Games / Top Games / Buy Bonus ...) - default state */
 [data-mj="game-catalog-category-slider-item"],
 [data-mj="game-catalog-mobile-category-chip"] {
   display: inline-flex !important;
@@ -26,8 +26,8 @@
 }
 
 /* Game category tabs - active state */
-[data-mj="game-catalog-category-slider-item"]:is(.active, .active-link, [aria-selected="true"], [aria-current="page"]),
-[data-mj="game-catalog-mobile-category-chip"]:is(.active, .active-link, [aria-selected="true"], [aria-current="page"]) {
+[data-mj="game-catalog-category-slider-item"]:is(.app-ltr-dr9wcw, .app-rtl-dr9wcw),
+[data-mj="game-catalog-mobile-category-chip"]:is(.app-ltr-2h2gey, .app-rtl-2h2gey) {
   border-color: #7d93ff !important;
   background: linear-gradient(180deg, #5b74ff 0%, #3049e6 100%) !important;
   box-shadow:
