@@ -323,6 +323,11 @@ button.sl-icon[name="search"]:disabled,
   display: none !important;
 }
 
+/* Divider line (<hr>) in the open sidebar menu. */
+.app-ltr-1wwyzge {
+  display: none !important;
+}
+
 /* ===== Winter theme v2: falling snow behind the page =====
    Two fixed layers on root-layout (z -1), click-through.
    Only transform is animated (GPU), each layer is one tile taller so the loop is seamless. */
