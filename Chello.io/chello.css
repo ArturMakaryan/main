@@ -121,5 +121,5 @@ input[placeholder="Provider Search"]:focus,
   border: 1px solid transparent !important;
   background:
     linear-gradient(180deg, rgba(44, 246, 147, 1.00) 0%, rgba(11, 119, 66, 1.00) 100%) padding-box,
-    linear-gradient(123.09deg, rgba(255, 255, 255, 1.00) 0%, rgba(25, 171, 100, 1.00) 100%) border-box !important;
+    linear-gradient(168deg, rgba(255, 255, 255, 1.00) 0%, rgb(14 137 77) 100%) border-box !important;
 }
