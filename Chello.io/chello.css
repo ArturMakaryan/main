@@ -111,3 +111,13 @@ input[placeholder="Provider Search"]:focus,
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
   pointer-events: none !important;
 }
+
+/* Register button: green gradient fill + white-to-green gradient border.
+   border-image would square off the rounded corners, so the border gradient
+   is painted on border-box under the fill on padding-box. */
+[data-mj="register-button"] {
+  border: 1px solid transparent !important;
+  background:
+    linear-gradient(180deg, rgba(44, 246, 147, 1.00) 0%, rgba(11, 119, 66, 1.00) 100%) padding-box,
+    linear-gradient(123.09deg, rgba(255, 255, 255, 1.00) 0%, rgba(25, 171, 100, 1.00) 100%) border-box !important;
+}
