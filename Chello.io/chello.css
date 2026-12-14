@@ -128,3 +128,8 @@ input[placeholder="Provider Search"]:focus,
 [data-mj="login-button"] {
   border: 1px solid #ffffff1a !important;
 }
+
+/* Slider arrow buttons (left / right) */
+:is(.app-ltr-e97qum, .app-rtl-e97qum, .app-ltr-1ilqsmb, .app-rtl-1ilqsmb):is([name="arrow_left"], [name="arrow_right"]) {
+  border: 1px solid #ffffff1a !important;
+}
