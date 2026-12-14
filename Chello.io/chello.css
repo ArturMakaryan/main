@@ -101,7 +101,7 @@ input {
 }
 
 /* Mobile bottom nav border: same radial ring as the category tabs,
-   sized in px for the wide bar; full white on the left corners, 50% on the right */
+   sized in px for the wide bar; #626ec7 full on the left corners, 50% on the right */
 [data-mj="bottom-nav"] > div::before {
   content: "" !important;
   position: absolute !important;
@@ -110,10 +110,10 @@ input {
   padding: 1px !important;
   border-radius: inherit !important;
   background:
-    radial-gradient(40px 72px at 29px -21px, #ffffff 0%, rgba(255, 255, 255, 0) 100%),
-    radial-gradient(63px 55px at 23px calc(100% + 4px), #ffffff 0%, rgba(255, 255, 255, 0) 100%),
-    radial-gradient(40px 72px at calc(100% - 29px) -21px, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%),
-    radial-gradient(63px 55px at calc(100% - 23px) calc(100% + 4px), rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%) !important;
+    radial-gradient(40px 72px at 29px -21px, #626ec7 0%, rgba(98, 110, 199, 0) 100%),
+    radial-gradient(63px 55px at 23px calc(100% + 4px), #626ec7 0%, rgba(98, 110, 199, 0) 100%),
+    radial-gradient(40px 72px at calc(100% - 29px) -21px, rgba(98, 110, 199, 0.5) 0%, rgba(98, 110, 199, 0) 100%),
+    radial-gradient(63px 55px at calc(100% - 23px) calc(100% + 4px), rgba(98, 110, 199, 0.5) 0%, rgba(98, 110, 199, 0) 100%) !important;
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
   -webkit-mask-composite: xor !important;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
