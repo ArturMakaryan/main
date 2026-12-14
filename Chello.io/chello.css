@@ -57,3 +57,8 @@
 [data-mj="game-catalog-mobile-category-chip"]:is(.app-ltr-2h2gey, .app-rtl-2h2gey)::before {
   opacity: 1 !important;
 }
+
+/* Inputs */
+input {
+  font-weight: 300 !important;
+}
