@@ -180,3 +180,8 @@ button[aria-label="arrow_right"],
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
   pointer-events: none !important;
 }
+
+/* Desktop category tabs: no gap between icon and text */
+[data-mj="game-catalog-category-slider-item"] {
+  gap: 0px !important;
+}
