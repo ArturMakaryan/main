@@ -95,6 +95,11 @@ input {
   border-radius: 16px !important;
 }
 
+/* Mobile bottom nav inner row */
+.app-ltr-x4xc5i {
+  border-radius: 12px 12px 0px 0px !important;
+}
+
 /* Mobile bottom nav border: same radial ring as the category tabs,
    sized in px for the wide bar; full white on the left corners, 50% on the right */
 [data-mj="bottom-nav"] > div::before {
