@@ -318,6 +318,11 @@ button.sl-icon[name="search"]:disabled,
   }
 }
 
+/* Not found on the public pages on 2026-12-14; added on request. */
+.app-ltr-vvhetf {
+  display: none !important;
+}
+
 /* ===== Winter theme v2: falling snow behind the page =====
    Two fixed layers on root-layout (z -1), click-through.
    Only transform is animated (GPU), each layer is one tile taller so the loop is seamless. */
