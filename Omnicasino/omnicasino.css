@@ -312,6 +312,12 @@ button.sl-icon[name="search"]:disabled,
   display: none !important;
 }
 
+@media (min-width: 769px) {
+  [data-mj="game-catalog-list"] {
+    gap: 12px !important;
+  }
+}
+
 /* ===== Winter theme v2: falling snow behind the page =====
    Two fixed layers on root-layout (z -1), click-through.
    Only transform is animated (GPU), each layer is one tile taller so the loop is seamless. */
