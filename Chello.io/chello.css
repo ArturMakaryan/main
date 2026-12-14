@@ -154,3 +154,29 @@ button[aria-label="arrow_right"],
 .sl-navlink {
   font-weight: 300 !important;
 }
+
+/* Sidebar sub-item - active state, same look as the active category tab.
+   Active class seen: .app-ltr-72em0h; default class is .app-ltr-1subssn,
+   so match any sub-item that is not the default (works if the hash varies per item). */
+[data-mj="sidebar-subitem"]:not(.app-ltr-1subssn, .app-rtl-1subssn) {
+  position: relative !important;
+  border-radius: 40px !important;
+  background: linear-gradient(180deg, #5b74ff 0%, #3049e6 100%) !important;
+  box-shadow: inset 0 -1px 6px 0 rgba(0, 0, 0, 0.25) !important;
+  color: #ffffff !important;
+}
+
+[data-mj="sidebar-subitem"]:not(.app-ltr-1subssn, .app-rtl-1subssn)::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  padding: 1px !important;
+  border-radius: inherit !important;
+  background:
+    radial-gradient(24.5% 142% at 17.6% -41.4%, #ffffff 0%, rgba(255, 255, 255, 0) 100%),
+    radial-gradient(38% 109% at 13.8% 108.6%, #ffffff 0%, rgba(255, 255, 255, 0) 100%) !important;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
+  -webkit-mask-composite: xor !important;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
+  pointer-events: none !important;
+}
