@@ -189,3 +189,8 @@ button[aria-label="arrow_right"],
 [data-mj="game-catalog-category-slider-item"] {
   gap: 0px !important;
 }
+
+/* Account menu links */
+[data-mj="account-menu"] .sl-navlink {
+  font-size: 14px !important;
+}
