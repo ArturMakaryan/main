@@ -37,6 +37,7 @@
   -webkit-mask-composite: xor !important;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
   pointer-events: none !important;
+  opacity: 0.5 !important; /* default state: border effect at 50% */
 }
 
 [data-mj="game-catalog-category-slider-item"]:hover,
@@ -49,4 +50,10 @@
 [data-mj="game-catalog-mobile-category-chip"]:is(.app-ltr-2h2gey, .app-rtl-2h2gey) {
   background: linear-gradient(180deg, #5b74ff 0%, #3049e6 100%) !important;
   color: #ffffff !important;
+}
+
+/* Active state: border effect at full strength */
+[data-mj="game-catalog-category-slider-item"]:is(.app-ltr-dr9wcw, .app-rtl-dr9wcw)::before,
+[data-mj="game-catalog-mobile-category-chip"]:is(.app-ltr-2h2gey, .app-rtl-2h2gey)::before {
+  opacity: 1 !important;
 }
