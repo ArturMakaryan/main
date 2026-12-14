@@ -131,6 +131,8 @@ input[placeholder="Provider Search"]:focus,
 
 /* Slider arrow buttons (left / right) */
 button[aria-label="arrow_left"],
-button[aria-label="arrow_right"] {
+button[aria-label="arrow_right"],
+.app-ltr-1n4nxm9,
+.app-rtl-1n4nxm9 {
   border: 1px solid #ffffff1a !important;
 }
