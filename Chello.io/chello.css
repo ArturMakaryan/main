@@ -63,7 +63,8 @@ input {
   font-weight: 300 !important;
 }
 
-/* Mobile game search, provider input and select - default state */
+/* Game search (desktop + mobile), provider input and select - default state */
+[data-mj="game-catalog-game-search"],
 [data-mj="game-catalog-mobile-search"],
 [data-mj="game-catalog-mobile-provider-input"],
 .sl-select__control {
@@ -73,6 +74,7 @@ input {
 }
 
 /* Focus state */
+[data-mj="game-catalog-game-search"]:focus,
 [data-mj="game-catalog-mobile-search"]:focus,
 [data-mj="game-catalog-mobile-provider-input"]:focus,
 .sl-select__control--is-focused,
