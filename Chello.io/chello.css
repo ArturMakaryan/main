@@ -84,3 +84,8 @@ input {
   outline: none !important;
   box-shadow: none !important;
 }
+
+/* Pages grid widget */
+[data-mj="widget-pages-grid"] {
+  gap: 8px !important;
+}
