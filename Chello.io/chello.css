@@ -97,26 +97,6 @@ input[placeholder="Provider Search"]:focus,
   gap: 8px !important;
 }
 
-/* Mobile bottom nav border: same radial ring as the category tabs,
-   sized in px for the wide bar; #626ec7 full on the left corners, 50% on the right */
-[data-mj="bottom-nav"] > div::before {
-  content: "" !important;
-  position: absolute !important;
-  inset: 0 !important;
-  z-index: 1 !important;
-  padding: 1px !important;
-  border-radius: inherit !important;
-  background:
-    radial-gradient(40px 72px at 29px -21px, #626ec7 0%, rgba(98, 110, 199, 0) 100%),
-    radial-gradient(63px 55px at 23px calc(100% + 4px), #626ec7 0%, rgba(98, 110, 199, 0) 100%),
-    radial-gradient(40px 72px at calc(100% - 29px) -21px, rgba(98, 110, 199, 0.5) 0%, rgba(98, 110, 199, 0) 100%),
-    radial-gradient(63px 55px at calc(100% - 23px) calc(100% + 4px), rgba(98, 110, 199, 0.5) 0%, rgba(98, 110, 199, 0) 100%) !important;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
-  -webkit-mask-composite: xor !important;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
-  pointer-events: none !important;
-}
-
 /* Register button: green gradient fill + white-to-green gradient border.
    border-image would square off the rounded corners, so the border gradient
    is painted on border-box under the fill on padding-box. */
