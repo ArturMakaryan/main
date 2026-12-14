@@ -147,3 +147,8 @@ button[aria-label="arrow_right"],
 .app-rtl-a93uc4 {
   padding: 12px !important;
 }
+
+/* Nav links */
+.sl-navlink {
+  font-weight: 300 !important;
+}
