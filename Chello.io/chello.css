@@ -202,3 +202,20 @@ button[aria-label="arrow_right"],
 [data-mj="account-menu"] .sl-navlink {
   font-size: 14px !important;
 }
+
+.app-ltr-lpy3h3,
+.app-rtl-lpy3h3 {
+  margin-top: 12px !important;
+  margin-bottom: 12px !important;
+}
+
+/* Logout button */
+[data-mj="logout-button"] {
+  font-size: 14px !important;
+}
+
+.app-ltr-1anvttn,
+.app-rtl-1anvttn {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
