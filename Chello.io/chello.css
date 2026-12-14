@@ -199,3 +199,20 @@ button[aria-label="arrow_right"],
   padding-top: 8px !important;
   padding-bottom: 8px !important;
 }
+
+/* Mobile bottom nav border: radial gradient #383bb2 -> #18194c, 1px ring.
+   Centered on the top edge so the bright part shows as a top glow line
+   (closest-side centered in the bar leaves the top edge almost fully dark). */
+[data-mj="bottom-nav"] > div::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  padding: 1px !important;
+  border-radius: inherit !important;
+  background: radial-gradient(50% 100% at 50% 0%, rgba(56, 59, 178, 1.00) 0%, rgba(24, 25, 76, 1.00) 100%) !important;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0) !important;
+  -webkit-mask-composite: xor !important;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) !important;
+  pointer-events: none !important;
+}
