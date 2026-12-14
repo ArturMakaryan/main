@@ -136,3 +136,14 @@ button[aria-label="arrow_right"],
 .app-rtl-1n4nxm9 {
   border: 1px solid #ffffff1a !important;
 }
+
+/* Padding tweaks */
+.app-ltr-1wcaknn,
+.app-rtl-1wcaknn {
+  padding: 0px !important;
+}
+
+.app-ltr-a93uc4,
+.app-rtl-a93uc4 {
+  padding: 12px !important;
+}
