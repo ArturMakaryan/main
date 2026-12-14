@@ -123,3 +123,8 @@ input[placeholder="Provider Search"]:focus,
     linear-gradient(180deg, rgba(44, 246, 147, 1.00) 0%, rgba(11, 119, 66, 1.00) 100%) padding-box,
     linear-gradient(168deg, rgba(255, 255, 255, 1.00) 0%, rgb(14 137 77) 100%) border-box !important;
 }
+
+/* Login button */
+[data-mj="login-button"] {
+  border: 1px solid #ffffff1a !important;
+}
