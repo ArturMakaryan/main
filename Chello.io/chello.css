@@ -158,7 +158,9 @@ button[aria-label="arrow_right"],
 /* Sidebar sub-item - active state, same look as the active category tab.
    Active class seen: .app-ltr-72em0h; default class is .app-ltr-1subssn,
    so match any sub-item that is not the default (works if the hash varies per item). */
-[data-mj="sidebar-subitem"]:not(.app-ltr-1subssn, .app-rtl-1subssn) {
+[data-mj="sidebar-subitem"]:not(.app-ltr-1subssn, .app-rtl-1subssn),
+.app-ltr-72em0h,
+.app-rtl-72em0h {
   position: relative !important;
   border-radius: 40px !important;
   background: linear-gradient(180deg, #5b74ff 0%, #3049e6 100%) !important;
@@ -166,7 +168,9 @@ button[aria-label="arrow_right"],
   color: #ffffff !important;
 }
 
-[data-mj="sidebar-subitem"]:not(.app-ltr-1subssn, .app-rtl-1subssn)::before {
+[data-mj="sidebar-subitem"]:not(.app-ltr-1subssn, .app-rtl-1subssn)::before,
+.app-ltr-72em0h::before,
+.app-rtl-72em0h::before {
   content: "" !important;
   position: absolute !important;
   inset: 0 !important;
