@@ -1,7 +1,7 @@
 /* Starsom custom CSS */
 
-/* Sidebar: Tennis item — spacing + white bottom line */
-[data-mj="sidebar-section"]:has(> a[href*="/so/home/tennis"]) {
+/* Sidebar: Tennis item (home + sportsbook) — spacing + white bottom line */
+[data-mj="sidebar-section"]:has(> a[href*="/tennis/demo"]) {
   margin-bottom: 8px !important;
   border-bottom: 6px solid #ffffff !important;
 }
