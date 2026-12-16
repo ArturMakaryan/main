@@ -3,5 +3,5 @@
 /* Sidebar: Tennis item (home + sportsbook) — spacing + white bottom line */
 [data-mj="sidebar-section"]:has(> a[href*="/tennis/demo"]) {
   margin-bottom: 8px !important;
-  border-bottom: 1px solid #ffffff !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
 }
