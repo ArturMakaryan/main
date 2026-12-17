@@ -118,3 +118,7 @@ input {
 .app-ltr-1c6zox8:active {
   transform: scale(0.97) !important;
 }
+
+[aria-label="deposit"] {
+  background-color: #ffffff !important;
+}
