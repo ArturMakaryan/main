@@ -146,10 +146,9 @@
 }
 
 [data-mj="footer"] .app-ltr-4bg65f {
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition: opacity 0.2s ease;
 }
 
 [data-mj="footer"] .app-ltr-4bg65f:hover {
   opacity: 0.8;
-  transform: scale(1.05);
 }
