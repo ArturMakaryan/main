@@ -119,6 +119,6 @@ input {
   transform: scale(0.97) !important;
 }
 
-[aria-label="deposit"] {
+[data-mj="custom-header"] [aria-label="deposit"] {
   background-color: #ffffff !important;
 }
