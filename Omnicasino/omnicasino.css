@@ -363,3 +363,9 @@ button.sl-icon[name="search"]:disabled,
   [data-mj="root-layout"]::before,
   [data-mj="root-layout"]::after { animation: none; }
 }
+
+@media (min-width: 1200px) {
+  .wheelWrapper_content__ZLP-C {
+    background-position: initial !important;
+  }
+}
