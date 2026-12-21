@@ -366,6 +366,7 @@ button.sl-icon[name="search"]:disabled,
 
 @media (min-width: 1200px) {
   .wheelWrapper_content__ZLP-C {
-    background-position: initial !important;
+    background-position: center top !important;
+    background-size: cover !important;
   }
 }
