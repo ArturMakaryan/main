@@ -9,7 +9,7 @@
      "859.6 د.م.", "د.م. 859.6"                 Arabic dirham sign (RTL)
 
    "MAD" is only changed as a whole upper-case word, so normal words are safe.
-   The currency dropdown / select (.sl-select) is skipped, so the SAR / MAD / USD
+   The currency dropdown (any sl-select__* class) is skipped, so the SAR / MAD / USD
    options keep their real names.
    Watches the page, so new rows, opened menus and live balance updates are converted too. */
 (function () {
@@ -20,7 +20,7 @@
   var MAD = /\bMAD\b/g;                                          // "MAD" as a whole word
   var DIRHAM = /د\.م\.?/g;                                        // Arabic dirham sign "د.م."
   var SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 1, INPUT: 1, CODE: 1, PRE: 1 };
-  var SKIP_INSIDE = '.sl-select';                                // currency dropdown: leave as is
+  var SKIP_INSIDE = '[class*="sl-select"]';                    // currency dropdown (sl-select__control, __menu, __option): leave as is
 
   function skipped(el) {
     if (!el || SKIP[el.nodeName]) return true;
