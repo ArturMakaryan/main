@@ -14,7 +14,7 @@
   const MAX_FLAKES = 95;
   // Pages where the snow is switched off (the wheel can flicker under a
   // full-screen canvas in Chrome on Windows notebooks).
-  const OFF_PAGES = /\/wheelprize(\/|$)/i;
+  const OFF_PAGES = /\/wheel(prize)?(\/|$)/i;
 
   const canvas = document.createElement("canvas");
   canvas.dataset.mj = "snow";
