@@ -760,3 +760,10 @@ html body .app-ltr-1wdhvac [wrap="wrap"].app-ltr-1o3dgb
     padding-inline: 9px !important;
   }
 }
+
+@media (min-width: 1200px) {
+  .wheelWrapper_content__ZLP-C {
+    background-position: center top !important;
+    background-size: cover !important;
+  }
+}
