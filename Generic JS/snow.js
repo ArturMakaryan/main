@@ -21,6 +21,9 @@
   const BLUR = 9;
   // Distance at which far flakes have faded to half strength.
   const HAZE = 12;
+  // Pages where the snow is switched off (the wheel flickers under a
+  // full-screen canvas in Chrome on Windows notebooks).
+  const OFF_PAGES = /\/wheelprize(\/|$)/i;
   // ---------------------------------------------------------------------
 
   const SPRITE = 48;
@@ -250,8 +253,10 @@
     frameId = requestAnimationFrame(tick);
   };
 
+  const isOffPage = () => OFF_PAGES.test(window.location.pathname);
+
   const start = () => {
-    if (!frameId) {
+    if (!frameId && !document.hidden && !isOffPage()) {
       lastTime = 0;
       frameId = requestAnimationFrame(tick);
     }
@@ -262,10 +267,21 @@
     frameId = 0;
   };
 
+  // The site changes pages without reloading, so keep checking the URL.
+  const syncPage = () => {
+    if (isOffPage()) {
+      stop();
+      canvas.remove();
+    } else if (!canvas.isConnected) {
+      document.body.appendChild(canvas);
+      resize();
+      start();
+    }
+  };
+
   const mount = () => {
-    document.body.appendChild(canvas);
-    resize();
-    start();
+    syncPage();
+    setInterval(syncPage, 250);
   };
 
   window.addEventListener("resize", resize);
