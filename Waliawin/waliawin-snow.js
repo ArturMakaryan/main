@@ -12,6 +12,9 @@
   // Tuning: flakes per 100,000 px² of screen, capped for big monitors.
   const DENSITY = 3;
   const MAX_FLAKES = 95;
+  // Pages where the snow is switched off (the wheel can flicker under a
+  // full-screen canvas in Chrome on Windows notebooks).
+  const OFF_PAGES = /\/wheelprize(\/|$)/i;
 
   const canvas = document.createElement("canvas");
   canvas.dataset.mj = "snow";
@@ -111,8 +114,10 @@
     frameId = requestAnimationFrame(tick);
   };
 
+  const isOffPage = () => OFF_PAGES.test(window.location.pathname);
+
   const start = () => {
-    if (!frameId) {
+    if (!frameId && !document.hidden && !isOffPage()) {
       lastTime = performance.now();
       frameId = requestAnimationFrame(tick);
     }
@@ -123,10 +128,21 @@
     frameId = 0;
   };
 
+  // The site changes pages without reloading, so keep checking the URL.
+  const syncPage = () => {
+    if (isOffPage()) {
+      stop();
+      canvas.remove();
+    } else if (!canvas.isConnected) {
+      document.body.appendChild(canvas);
+      resize();
+      start();
+    }
+  };
+
   const mount = () => {
-    document.body.appendChild(canvas);
-    resize();
-    start();
+    syncPage();
+    setInterval(syncPage, 250);
   };
 
   window.addEventListener("resize", resize);
