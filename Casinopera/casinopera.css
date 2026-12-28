@@ -1,1 +1,11 @@
 /* Casinopera custom styles */
+
+.sl-navlink {
+  font-weight: 300 !important;
+}
+
+[data-mj="game-catalog-category-slider-item"],
+[data-mj="game-catalog-mobile-category-chip"] {
+  font-size: 14px !important;
+  font-weight: 300 !important;
+}
