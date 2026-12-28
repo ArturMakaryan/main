@@ -1,6 +1,7 @@
 /* Casinopera custom styles */
 
-.sl-navlink {
+.sl-navlink.app-ltr-1eg7vea,
+.sl-navlink.app-ltr-1eg7vea * {
   font-weight: 300 !important;
 }
 
